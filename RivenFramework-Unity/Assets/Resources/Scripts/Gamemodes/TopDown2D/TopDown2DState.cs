@@ -9,7 +9,7 @@ using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
 
-[CreateAssetMenu(fileName="TopDown2DState", menuName="Neverway/ScriptableObjects/Controllers/TopDown2DState")]
+[CreateAssetMenu(fileName="TopDown2DState", menuName="Neverway/ScriptableObjects/States/TopDown2DState")]
 public class TopDown2DState : PlayerState
 {
     //=-----------------=
