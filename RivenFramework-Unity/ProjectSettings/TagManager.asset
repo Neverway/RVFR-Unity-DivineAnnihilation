@@ -8,6 +8,8 @@ TagManager:
   - LoadingBar
   - TilemapContainer
   - AssetContainer
+  - PhysProp
+  - Pawn
   layers:
   - Default
   - TransparentFX
@@ -44,6 +46,15 @@ TagManager:
   m_SortingLayers:
   - name: Default
     uniqueID: 0
+    locked: 0
+  - name: Depth Layer 1
+    uniqueID: 57097535
+    locked: 0
+  - name: Depth Layer 2
+    uniqueID: 4179818505
+    locked: 0
+  - name: Depth Layer 3
+    uniqueID: 2801147829
     locked: 0
   - name: Trigger
     uniqueID: 871958853
