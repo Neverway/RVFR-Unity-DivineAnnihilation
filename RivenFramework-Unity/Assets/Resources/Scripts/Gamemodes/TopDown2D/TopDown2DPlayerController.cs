@@ -20,25 +20,25 @@ public class TopDown2DPlayerController : PawnController
     //=-----------------=
     // Private Variables
     //=-----------------=
-    public Vector2 movementDirection;
-    public float sprintingSpeedMultiplier = 1.25f;
+    //public static Vector2 movementDirection;
+    public static float sprintingSpeedMultiplier = 1.25f;
     private static readonly int MoveX = Animator.StringToHash("MoveX");
     private static readonly int MoveY = Animator.StringToHash("MoveY");
     private static readonly int LastX = Animator.StringToHash("LastX");
     private static readonly int LastY = Animator.StringToHash("LastY");
-    public Vector2 facingDirection;
-    public bool invulnerable;
+    //public static Vector2 _pawn.faceDirection;
+    //public static bool invulnerable;
 
 
     //=-----------------=
     // Reference Variables
     //=-----------------=
     private GameInstance gameInstance;
-    public InputActions.TopDown2DActions topdown2DActions;
-    private Rigidbody2D entityRigidbody2D;
+    public InputActions.TopDown2DActions topDown2DActions;
+    private Rigidbody2D pawnRigidbody2D;
     private Animator animator;
-    private Pawn entity;
-    private Pawn_Inventory entityInventory;
+    private Pawn pawn;
+    private Pawn_Inventory pawnInventory;
     [SerializeField] private GameObject interactionPrefab;
 
 
@@ -48,41 +48,42 @@ public class TopDown2DPlayerController : PawnController
     public override void PawnAwake(Pawn _pawn)
     {
         gameInstance = FindObjectOfType<GameInstance>();
-        topdown2DActions = new InputActions().TopDown2D;
-        topdown2DActions.Enable();
+        topDown2DActions = new InputActions().TopDown2D;
+        topDown2DActions.Enable();
         GetReferences(_pawn);
     }
     
     public override void PawnUpdate(Pawn _pawn)
     {
         //if (!_pawn.isPossessed) return; // I guess we ignore this in the report of the Framework?
-        if (topdown2DActions.Pause.WasPressedThisFrame()) gameInstance.UI_ShowPause();
-        if (topdown2DActions.Menu.WasPressedThisFrame()) gameInstance.UI_ShowInventory();
-        if (topdown2DActions.Interact.WasPressedThisFrame() && entity.isNearInteractable) Interact();
+        if (topDown2DActions.Pause.WasPressedThisFrame()) gameInstance.UI_ShowPause();
+        if (topDown2DActions.Menu.WasPressedThisFrame()) gameInstance.UI_ShowInventory();
+        if (topDown2DActions.Interact.WasPressedThisFrame() && pawn.isNearInteractable) Interact(_pawn);
         if (_pawn.isPaused) return;
         
         // Switch between walk speed and sprint speed
-        _pawn.currentState.movementSpeed = topdown2DActions.Action.IsPressed() ? _pawn.currentState.movementSpeed*sprintingSpeedMultiplier : _pawn.defaultState.data.movementSpeed; 
+        _pawn.currentState.movementSpeed = topDown2DActions.Action.IsPressed() ? _pawn.currentState.movementSpeed*sprintingSpeedMultiplier : _pawn.defaultState.data.movementSpeed; 
         
         // Cycle Actions
-        if (entityInventory)
+        if (pawnInventory)
         {
-            if (topdown2DActions.L1.WasPressedThisFrame())
-                entityInventory.CycleAction(-1);
-            else if (topdown2DActions.R1.WasPressedThisFrame())
-                entityInventory.CycleAction(1);
-            if (topdown2DActions.Interact.WasPressedThisFrame())
-                entityInventory.UseItem();
+            if (topDown2DActions.L1.WasPressedThisFrame())
+                pawnInventory.CycleAction(-1);
+            else if (topDown2DActions.R1.WasPressedThisFrame())
+                pawnInventory.CycleAction(1);
+            if (topDown2DActions.Interact.WasPressedThisFrame())
+                pawnInventory.UseItem();
         }
-        movementDirection = topdown2DActions.Move.ReadValue<Vector2>();
+        var movement = topDown2DActions.Move.ReadValue<Vector2>();
+        Debug.Log(movement);
+        UpdateMovement(_pawn, movement);
+        UpdateAnimator(_pawn, movement);
     }
 
     public override void PawnFixedUpdate(Pawn _pawn)
     {
-        if (!_pawn.isPossessed) return;
+        //if (!_pawn.isPossessed) return;
         if (_pawn.isPaused) return;
-        UpdateMovement();
-        UpdateAnimator();
     }
 
     
@@ -91,41 +92,41 @@ public class TopDown2DPlayerController : PawnController
     //=-----------------=
     private void GetReferences(Pawn _pawn)
     {
-        entityRigidbody2D = _pawn.GetComponent<Rigidbody2D>();
+        pawnRigidbody2D = _pawn.GetComponent<Rigidbody2D>();
         animator = _pawn.GetComponent<Animator>();
-        entity = _pawn;
-        entityInventory = _pawn.GetComponent<Pawn_Inventory>();
+        pawn = _pawn;
+        pawnInventory = _pawn.GetComponent<Pawn_Inventory>();
         _pawn.currentState = _pawn.defaultState.data;
         _pawn.OnPawnHeal += OnPawnHeal;
         _pawn.OnPawnHurt += OnPawnHurt;
         _pawn.OnPawnDeath += OnPawnDeath;
     }
     
-    private void UpdateMovement()
+    private void UpdateMovement(Pawn _pawn, Vector2 _movement)
     {
         // Update object position
-        var position = entity.transform.position;
-        if (entityRigidbody2D)
+        var position = pawn.transform.position;
+        if (pawnRigidbody2D)
         {
-            entityRigidbody2D.MovePosition(position + new Vector3(
-                movementDirection.x, 
-                movementDirection.y, 
-                position.z) * (entity.currentState.movementSpeed * Time.fixedDeltaTime));
+            pawnRigidbody2D.MovePosition(position + new Vector3(
+                _movement.x, 
+                _movement.y, 
+                position.z) * (pawn.currentState.movementSpeed * Time.fixedDeltaTime));
         }
 
-        entity.faceDirection = GetFaceDirection(-90);
+        pawn.faceDirection = GetFaceDirection(_pawn, -90);
     }
     
-    private void UpdateAnimator()
+    private void UpdateAnimator(Pawn _pawn, Vector2 _movement)
     {
         if (!animator || !animator.enabled) return;
         // Set Animator Moving Direction
-        animator.SetFloat(MoveX, movementDirection.x);
-        animator.SetFloat(MoveY, movementDirection.y);
+        animator.SetFloat(MoveX, _movement.x);
+        animator.SetFloat(MoveY, _movement.y);
         // Set Animator Idling Direction
-        if (movementDirection.x != 0 || movementDirection.y != 0) { facingDirection = movementDirection; }
-        animator.SetFloat(LastX, facingDirection.x);
-        animator.SetFloat(LastY, facingDirection.y);
+        if (_movement.x != 0 || _movement.y != 0) { _pawn.faceDirection = new Quaternion(_movement.x, _movement.y, 0, 0); }
+        animator.SetFloat(LastX, _pawn.faceDirection.x);
+        animator.SetFloat(LastY, _pawn.faceDirection.y);
     }
 
     private void OnPawnHeal()
@@ -143,14 +144,14 @@ public class TopDown2DPlayerController : PawnController
         animator.Play("Knockout");
     }
 
-    private void Interact()
+    private void Interact(Pawn _pawn)
     {
         // Get interaction direction
-        var directionalRotation = facingDirection.y switch
+        var directionalRotation = _pawn.faceDirection.y switch
         {
             1 => 0,
             -1 => 180,
-            _ => facingDirection.x switch
+            _ => _pawn.faceDirection.x switch
             {
                 1 => -90,
                 -1 => 90,
@@ -159,9 +160,9 @@ public class TopDown2DPlayerController : PawnController
         };
     
         // Create interaction trigger
-        var interactionTrigger = Instantiate(interactionPrefab, entity.transform.position, Quaternion.Euler(0, 0, directionalRotation));
-        interactionTrigger.GetComponent<Trigger2D_Interaction>().targetPawn = entity;
-        interactionTrigger.GetComponent<Object_DepthAssigner>().depthLayer = entity.GetComponent<Object_DepthAssigner>().depthLayer;
+        var interactionTrigger = Instantiate(interactionPrefab, pawn.transform.position, Quaternion.Euler(0, 0, directionalRotation));
+        interactionTrigger.GetComponent<Trigger2D_Interaction>().targetPawn = pawn;
+        interactionTrigger.GetComponent<Object_DepthAssigner>().depthLayer = pawn.GetComponent<Object_DepthAssigner>().depthLayer;
         Destroy(interactionTrigger, 0.15f);
     }
 
@@ -169,10 +170,10 @@ public class TopDown2DPlayerController : PawnController
     //=-----------------=
     // External Functions
     //=-----------------=
-    public Quaternion GetFaceDirection()
+    public Quaternion GetFaceDirection(Pawn _pawn)
     {
-        // Calculate the angle based on the facingDirection vector
-        float angle = Mathf.Atan2(facingDirection.y, facingDirection.x) * Mathf.Rad2Deg;
+        // Calculate the angle based on the _pawn.faceDirection vector
+        float angle = Mathf.Atan2(_pawn.faceDirection.y, _pawn.faceDirection.x) * Mathf.Rad2Deg;
     
         // Create a Quaternion representing the rotation
         Quaternion rotation = Quaternion.Euler(new Vector3(0, 0, angle));
@@ -180,10 +181,10 @@ public class TopDown2DPlayerController : PawnController
         return rotation;
     }
 
-    public Quaternion GetFaceDirection(int zRotationOffset)
+    public Quaternion GetFaceDirection(Pawn _pawn, int zRotationOffset)
     {
-        // Calculate the angle based on the facingDirection vector
-        float angle = Mathf.Atan2(facingDirection.y, facingDirection.x) * Mathf.Rad2Deg;
+        // Calculate the angle based on the _pawn.faceDirection vector
+        float angle = Mathf.Atan2(_pawn.faceDirection.y, _pawn.faceDirection.x) * Mathf.Rad2Deg;
     
         // Create a Quaternion representing the rotation
         Quaternion rotation = Quaternion.Euler(new Vector3(0, 0, angle+zRotationOffset));
