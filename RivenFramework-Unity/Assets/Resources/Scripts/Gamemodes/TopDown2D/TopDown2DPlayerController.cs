@@ -26,7 +26,7 @@ public class TopDown2DPlayerController : PawnController
     private static readonly int MoveY = Animator.StringToHash("MoveY");
     private static readonly int LastX = Animator.StringToHash("LastX");
     private static readonly int LastY = Animator.StringToHash("LastY");
-    //public static Vector2 _pawn.faceDirection;
+    //public static Vector2 _pawn.currentState.faceDirection;
     //public static bool invulnerable;
 
 
@@ -75,7 +75,6 @@ public class TopDown2DPlayerController : PawnController
                 pawnInventory.UseItem();
         }
         var movement = topDown2DActions.Move.ReadValue<Vector2>();
-        Debug.Log(movement);
         UpdateMovement(_pawn, movement);
         UpdateAnimator(_pawn, movement);
     }
@@ -94,6 +93,7 @@ public class TopDown2DPlayerController : PawnController
     {
         pawnRigidbody2D = _pawn.GetComponent<Rigidbody2D>();
         animator = _pawn.GetComponent<Animator>();
+        animator.runtimeAnimatorController = _pawn.currentState.animator;
         pawn = _pawn;
         pawnInventory = _pawn.GetComponent<Pawn_Inventory>();
         _pawn.currentState = _pawn.defaultState.data;
@@ -124,9 +124,12 @@ public class TopDown2DPlayerController : PawnController
         animator.SetFloat(MoveX, _movement.x);
         animator.SetFloat(MoveY, _movement.y);
         // Set Animator Idling Direction
-        if (_movement.x != 0 || _movement.y != 0) { _pawn.faceDirection = new Quaternion(_movement.x, _movement.y, 0, 0); }
-        animator.SetFloat(LastX, _pawn.faceDirection.x);
-        animator.SetFloat(LastY, _pawn.faceDirection.y);
+        if (_movement.x != 0 || _movement.y != 0)
+        {
+            _pawn.currentState.faceDirection = _movement; 
+        }
+        animator.SetFloat(LastX, _pawn.currentState.faceDirection.x);
+        animator.SetFloat(LastY, _pawn.currentState.faceDirection.y);
     }
 
     private void OnPawnHeal()
@@ -147,11 +150,11 @@ public class TopDown2DPlayerController : PawnController
     private void Interact(Pawn _pawn)
     {
         // Get interaction direction
-        var directionalRotation = _pawn.faceDirection.y switch
+        var directionalRotation = _pawn.currentState.faceDirection.y switch
         {
             1 => 0,
             -1 => 180,
-            _ => _pawn.faceDirection.x switch
+            _ => _pawn.currentState.faceDirection.x switch
             {
                 1 => -90,
                 -1 => 90,
@@ -172,8 +175,8 @@ public class TopDown2DPlayerController : PawnController
     //=-----------------=
     public Quaternion GetFaceDirection(Pawn _pawn)
     {
-        // Calculate the angle based on the _pawn.faceDirection vector
-        float angle = Mathf.Atan2(_pawn.faceDirection.y, _pawn.faceDirection.x) * Mathf.Rad2Deg;
+        // Calculate the angle based on the _pawn.currentState.faceDirection vector
+        float angle = Mathf.Atan2(_pawn.currentState.faceDirection.y, _pawn.currentState.faceDirection.x) * Mathf.Rad2Deg;
     
         // Create a Quaternion representing the rotation
         Quaternion rotation = Quaternion.Euler(new Vector3(0, 0, angle));
@@ -183,8 +186,8 @@ public class TopDown2DPlayerController : PawnController
 
     public Quaternion GetFaceDirection(Pawn _pawn, int zRotationOffset)
     {
-        // Calculate the angle based on the _pawn.faceDirection vector
-        float angle = Mathf.Atan2(_pawn.faceDirection.y, _pawn.faceDirection.x) * Mathf.Rad2Deg;
+        // Calculate the angle based on the _pawn.currentState.faceDirection vector
+        float angle = Mathf.Atan2(_pawn.currentState.faceDirection.y, _pawn.currentState.faceDirection.x) * Mathf.Rad2Deg;
     
         // Create a Quaternion representing the rotation
         Quaternion rotation = Quaternion.Euler(new Vector3(0, 0, angle+zRotationOffset));
