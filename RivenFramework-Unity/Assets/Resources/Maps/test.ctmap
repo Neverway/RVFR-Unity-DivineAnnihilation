@@ -1,0 +1,952 @@
+{
+    "tiles": [
+        {
+            "layer": 0,
+            "layerID": "L1 Ground",
+            "id": "AutumnCastle_25",
+            "uniqueId": 0,
+            "position": {
+                "x": -7,
+                "y": -3,
+                "z": 0
+            },
+            "unsnappedPosition": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "assetData": []
+        },
+        {
+            "layer": 0,
+            "layerID": "L1 Ground",
+            "id": "AutumnCastle_25",
+            "uniqueId": 0,
+            "position": {
+                "x": -7,
+                "y": -2,
+                "z": 0
+            },
+            "unsnappedPosition": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "assetData": []
+        },
+        {
+            "layer": 0,
+            "layerID": "L1 Ground",
+            "id": "AutumnCastle_25",
+            "uniqueId": 0,
+            "position": {
+                "x": -7,
+                "y": -1,
+                "z": 0
+            },
+            "unsnappedPosition": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "assetData": []
+        },
+        {
+            "layer": 0,
+            "layerID": "L1 Ground",
+            "id": "AutumnCastle_25",
+            "uniqueId": 0,
+            "position": {
+                "x": -7,
+                "y": 0,
+                "z": 0
+            },
+            "unsnappedPosition": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "assetData": []
+        },
+        {
+            "layer": 0,
+            "layerID": "L1 Ground",
+            "id": "AutumnCastle_25",
+            "uniqueId": 0,
+            "position": {
+                "x": -7,
+                "y": 1,
+                "z": 0
+            },
+            "unsnappedPosition": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "assetData": []
+        },
+        {
+            "layer": 0,
+            "layerID": "L1 Ground",
+            "id": "AutumnCastle_25",
+            "uniqueId": 0,
+            "position": {
+                "x": -7,
+                "y": 2,
+                "z": 0
+            },
+            "unsnappedPosition": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "assetData": []
+        },
+        {
+            "layer": 0,
+            "layerID": "L1 Ground",
+            "id": "AutumnCastle_25",
+            "uniqueId": 0,
+            "position": {
+                "x": -6,
+                "y": -3,
+                "z": 0
+            },
+            "unsnappedPosition": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "assetData": []
+        },
+        {
+            "layer": 0,
+            "layerID": "L1 Ground",
+            "id": "AutumnCastle_25",
+            "uniqueId": 0,
+            "position": {
+                "x": -6,
+                "y": -2,
+                "z": 0
+            },
+            "unsnappedPosition": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "assetData": []
+        },
+        {
+            "layer": 0,
+            "layerID": "L1 Ground",
+            "id": "AutumnCastle_25",
+            "uniqueId": 0,
+            "position": {
+                "x": -6,
+                "y": -1,
+                "z": 0
+            },
+            "unsnappedPosition": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "assetData": []
+        },
+        {
+            "layer": 0,
+            "layerID": "L1 Ground",
+            "id": "AutumnCastle_25",
+            "uniqueId": 0,
+            "position": {
+                "x": -6,
+                "y": 0,
+                "z": 0
+            },
+            "unsnappedPosition": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "assetData": []
+        },
+        {
+            "layer": 0,
+            "layerID": "L1 Ground",
+            "id": "AutumnCastle_25",
+            "uniqueId": 0,
+            "position": {
+                "x": -6,
+                "y": 1,
+                "z": 0
+            },
+            "unsnappedPosition": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "assetData": []
+        },
+        {
+            "layer": 0,
+            "layerID": "L1 Ground",
+            "id": "AutumnCastle_25",
+            "uniqueId": 0,
+            "position": {
+                "x": -6,
+                "y": 2,
+                "z": 0
+            },
+            "unsnappedPosition": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "assetData": []
+        },
+        {
+            "layer": 0,
+            "layerID": "L1 Ground",
+            "id": "AutumnCastle_25",
+            "uniqueId": 0,
+            "position": {
+                "x": -5,
+                "y": -3,
+                "z": 0
+            },
+            "unsnappedPosition": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "assetData": []
+        },
+        {
+            "layer": 0,
+            "layerID": "L1 Ground",
+            "id": "AutumnCastle_25",
+            "uniqueId": 0,
+            "position": {
+                "x": -5,
+                "y": -2,
+                "z": 0
+            },
+            "unsnappedPosition": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "assetData": []
+        },
+        {
+            "layer": 0,
+            "layerID": "L1 Ground",
+            "id": "AutumnCastle_25",
+            "uniqueId": 0,
+            "position": {
+                "x": -5,
+                "y": -1,
+                "z": 0
+            },
+            "unsnappedPosition": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "assetData": []
+        },
+        {
+            "layer": 0,
+            "layerID": "L1 Ground",
+            "id": "AutumnCastle_25",
+            "uniqueId": 0,
+            "position": {
+                "x": -5,
+                "y": 0,
+                "z": 0
+            },
+            "unsnappedPosition": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "assetData": []
+        },
+        {
+            "layer": 0,
+            "layerID": "L1 Ground",
+            "id": "AutumnCastle_25",
+            "uniqueId": 0,
+            "position": {
+                "x": -5,
+                "y": 1,
+                "z": 0
+            },
+            "unsnappedPosition": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "assetData": []
+        },
+        {
+            "layer": 0,
+            "layerID": "L1 Ground",
+            "id": "AutumnCastle_25",
+            "uniqueId": 0,
+            "position": {
+                "x": -5,
+                "y": 2,
+                "z": 0
+            },
+            "unsnappedPosition": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "assetData": []
+        },
+        {
+            "layer": 0,
+            "layerID": "L1 Ground",
+            "id": "AutumnCastle_25",
+            "uniqueId": 0,
+            "position": {
+                "x": -4,
+                "y": -3,
+                "z": 0
+            },
+            "unsnappedPosition": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "assetData": []
+        },
+        {
+            "layer": 0,
+            "layerID": "L1 Ground",
+            "id": "AutumnCastle_25",
+            "uniqueId": 0,
+            "position": {
+                "x": -4,
+                "y": -2,
+                "z": 0
+            },
+            "unsnappedPosition": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "assetData": []
+        },
+        {
+            "layer": 0,
+            "layerID": "L1 Ground",
+            "id": "AutumnCastle_25",
+            "uniqueId": 0,
+            "position": {
+                "x": -4,
+                "y": -1,
+                "z": 0
+            },
+            "unsnappedPosition": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "assetData": []
+        },
+        {
+            "layer": 0,
+            "layerID": "L1 Ground",
+            "id": "AutumnCastle_25",
+            "uniqueId": 0,
+            "position": {
+                "x": -4,
+                "y": 0,
+                "z": 0
+            },
+            "unsnappedPosition": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "assetData": []
+        },
+        {
+            "layer": 0,
+            "layerID": "L1 Ground",
+            "id": "AutumnCastle_25",
+            "uniqueId": 0,
+            "position": {
+                "x": -4,
+                "y": 1,
+                "z": 0
+            },
+            "unsnappedPosition": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "assetData": []
+        },
+        {
+            "layer": 0,
+            "layerID": "L1 Ground",
+            "id": "AutumnCastle_25",
+            "uniqueId": 0,
+            "position": {
+                "x": -4,
+                "y": 2,
+                "z": 0
+            },
+            "unsnappedPosition": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "assetData": []
+        },
+        {
+            "layer": 0,
+            "layerID": "L1 Ground",
+            "id": "AutumnCastle_25",
+            "uniqueId": 0,
+            "position": {
+                "x": -3,
+                "y": -3,
+                "z": 0
+            },
+            "unsnappedPosition": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "assetData": []
+        },
+        {
+            "layer": 0,
+            "layerID": "L1 Ground",
+            "id": "AutumnCastle_25",
+            "uniqueId": 0,
+            "position": {
+                "x": -3,
+                "y": -2,
+                "z": 0
+            },
+            "unsnappedPosition": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "assetData": []
+        },
+        {
+            "layer": 0,
+            "layerID": "L1 Ground",
+            "id": "AutumnCastle_25",
+            "uniqueId": 0,
+            "position": {
+                "x": -3,
+                "y": -1,
+                "z": 0
+            },
+            "unsnappedPosition": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "assetData": []
+        },
+        {
+            "layer": 0,
+            "layerID": "L1 Ground",
+            "id": "AutumnCastle_25",
+            "uniqueId": 0,
+            "position": {
+                "x": -3,
+                "y": 0,
+                "z": 0
+            },
+            "unsnappedPosition": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "assetData": []
+        },
+        {
+            "layer": 0,
+            "layerID": "L1 Ground",
+            "id": "AutumnCastle_25",
+            "uniqueId": 0,
+            "position": {
+                "x": -3,
+                "y": 1,
+                "z": 0
+            },
+            "unsnappedPosition": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "assetData": []
+        },
+        {
+            "layer": 0,
+            "layerID": "L1 Ground",
+            "id": "AutumnCastle_25",
+            "uniqueId": 0,
+            "position": {
+                "x": -3,
+                "y": 2,
+                "z": 0
+            },
+            "unsnappedPosition": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "assetData": []
+        },
+        {
+            "layer": 0,
+            "layerID": "L1 Ground",
+            "id": "AutumnCastle_25",
+            "uniqueId": 0,
+            "position": {
+                "x": -2,
+                "y": -3,
+                "z": 0
+            },
+            "unsnappedPosition": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "assetData": []
+        },
+        {
+            "layer": 0,
+            "layerID": "L1 Ground",
+            "id": "AutumnCastle_25",
+            "uniqueId": 0,
+            "position": {
+                "x": -2,
+                "y": -2,
+                "z": 0
+            },
+            "unsnappedPosition": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "assetData": []
+        },
+        {
+            "layer": 0,
+            "layerID": "L1 Ground",
+            "id": "AutumnCastle_25",
+            "uniqueId": 0,
+            "position": {
+                "x": -2,
+                "y": -1,
+                "z": 0
+            },
+            "unsnappedPosition": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "assetData": []
+        },
+        {
+            "layer": 0,
+            "layerID": "L1 Ground",
+            "id": "AutumnCastle_25",
+            "uniqueId": 0,
+            "position": {
+                "x": -2,
+                "y": 0,
+                "z": 0
+            },
+            "unsnappedPosition": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "assetData": []
+        },
+        {
+            "layer": 0,
+            "layerID": "L1 Ground",
+            "id": "AutumnCastle_25",
+            "uniqueId": 0,
+            "position": {
+                "x": -2,
+                "y": 1,
+                "z": 0
+            },
+            "unsnappedPosition": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "assetData": []
+        },
+        {
+            "layer": 0,
+            "layerID": "L1 Ground",
+            "id": "AutumnCastle_25",
+            "uniqueId": 0,
+            "position": {
+                "x": -2,
+                "y": 2,
+                "z": 0
+            },
+            "unsnappedPosition": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "assetData": []
+        },
+        {
+            "layer": 0,
+            "layerID": "L1 Ground",
+            "id": "AutumnCastle_25",
+            "uniqueId": 0,
+            "position": {
+                "x": -1,
+                "y": -3,
+                "z": 0
+            },
+            "unsnappedPosition": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "assetData": []
+        },
+        {
+            "layer": 0,
+            "layerID": "L1 Ground",
+            "id": "AutumnCastle_25",
+            "uniqueId": 0,
+            "position": {
+                "x": -1,
+                "y": -2,
+                "z": 0
+            },
+            "unsnappedPosition": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "assetData": []
+        },
+        {
+            "layer": 0,
+            "layerID": "L1 Ground",
+            "id": "AutumnCastle_25",
+            "uniqueId": 0,
+            "position": {
+                "x": -1,
+                "y": -1,
+                "z": 0
+            },
+            "unsnappedPosition": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "assetData": []
+        },
+        {
+            "layer": 0,
+            "layerID": "L1 Ground",
+            "id": "AutumnCastle_25",
+            "uniqueId": 0,
+            "position": {
+                "x": -1,
+                "y": 0,
+                "z": 0
+            },
+            "unsnappedPosition": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "assetData": []
+        },
+        {
+            "layer": 0,
+            "layerID": "L1 Ground",
+            "id": "AutumnCastle_25",
+            "uniqueId": 0,
+            "position": {
+                "x": -1,
+                "y": 1,
+                "z": 0
+            },
+            "unsnappedPosition": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "assetData": []
+        },
+        {
+            "layer": 0,
+            "layerID": "L1 Ground",
+            "id": "AutumnCastle_25",
+            "uniqueId": 0,
+            "position": {
+                "x": -1,
+                "y": 2,
+                "z": 0
+            },
+            "unsnappedPosition": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "assetData": []
+        },
+        {
+            "layer": 0,
+            "layerID": "L1 Ground",
+            "id": "AutumnCastle_25",
+            "uniqueId": 0,
+            "position": {
+                "x": 0,
+                "y": -3,
+                "z": 0
+            },
+            "unsnappedPosition": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "assetData": []
+        },
+        {
+            "layer": 0,
+            "layerID": "L1 Ground",
+            "id": "AutumnCastle_25",
+            "uniqueId": 0,
+            "position": {
+                "x": 0,
+                "y": -2,
+                "z": 0
+            },
+            "unsnappedPosition": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "assetData": []
+        },
+        {
+            "layer": 0,
+            "layerID": "L1 Ground",
+            "id": "AutumnCastle_25",
+            "uniqueId": 0,
+            "position": {
+                "x": 0,
+                "y": -1,
+                "z": 0
+            },
+            "unsnappedPosition": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "assetData": []
+        },
+        {
+            "layer": 0,
+            "layerID": "L1 Ground",
+            "id": "AutumnCastle_25",
+            "uniqueId": 0,
+            "position": {
+                "x": 0,
+                "y": 0,
+                "z": 0
+            },
+            "unsnappedPosition": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "assetData": []
+        },
+        {
+            "layer": 0,
+            "layerID": "L1 Ground",
+            "id": "AutumnCastle_25",
+            "uniqueId": 0,
+            "position": {
+                "x": 0,
+                "y": 1,
+                "z": 0
+            },
+            "unsnappedPosition": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "assetData": []
+        },
+        {
+            "layer": 0,
+            "layerID": "L1 Ground",
+            "id": "AutumnCastle_25",
+            "uniqueId": 0,
+            "position": {
+                "x": 0,
+                "y": 2,
+                "z": 0
+            },
+            "unsnappedPosition": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "assetData": []
+        },
+        {
+            "layer": 0,
+            "layerID": "L1 Ground",
+            "id": "AutumnCastle_25",
+            "uniqueId": 0,
+            "position": {
+                "x": 1,
+                "y": -3,
+                "z": 0
+            },
+            "unsnappedPosition": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "assetData": []
+        },
+        {
+            "layer": 0,
+            "layerID": "L1 Ground",
+            "id": "AutumnCastle_25",
+            "uniqueId": 0,
+            "position": {
+                "x": 1,
+                "y": -2,
+                "z": 0
+            },
+            "unsnappedPosition": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "assetData": []
+        },
+        {
+            "layer": 0,
+            "layerID": "L1 Ground",
+            "id": "AutumnCastle_25",
+            "uniqueId": 0,
+            "position": {
+                "x": 1,
+                "y": -1,
+                "z": 0
+            },
+            "unsnappedPosition": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "assetData": []
+        },
+        {
+            "layer": 0,
+            "layerID": "L1 Ground",
+            "id": "AutumnCastle_25",
+            "uniqueId": 0,
+            "position": {
+                "x": 1,
+                "y": 0,
+                "z": 0
+            },
+            "unsnappedPosition": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "assetData": []
+        },
+        {
+            "layer": 0,
+            "layerID": "L1 Ground",
+            "id": "AutumnCastle_25",
+            "uniqueId": 0,
+            "position": {
+                "x": 1,
+                "y": 1,
+                "z": 0
+            },
+            "unsnappedPosition": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "assetData": []
+        },
+        {
+            "layer": 0,
+            "layerID": "L1 Ground",
+            "id": "AutumnCastle_25",
+            "uniqueId": 0,
+            "position": {
+                "x": 1,
+                "y": 2,
+                "z": 0
+            },
+            "unsnappedPosition": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "assetData": []
+        }
+    ],
+    "assets": [
+        {
+            "layer": 0,
+            "layerID": "",
+            "id": "Light2DSun",
+            "uniqueId": 0,
+            "position": {
+                "x": 0,
+                "y": 0,
+                "z": 0
+            },
+            "unsnappedPosition": {
+                "x": 2.0,
+                "y": -1.0,
+                "z": 0.0
+            },
+            "assetData": [
+                {
+                    "name": "signalChannel",
+                    "type": "System.String",
+                    "value": ""
+                },
+                {
+                    "name": "isPowered",
+                    "type": "System.Boolean",
+                    "value": "False"
+                }
+            ]
+        }
+    ]
+}

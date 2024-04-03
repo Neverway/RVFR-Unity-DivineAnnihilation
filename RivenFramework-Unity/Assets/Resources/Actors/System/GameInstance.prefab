@@ -65,11 +65,12 @@ MonoBehaviour:
   - {fileID: 1507811972370413053, guid: aebdf1af0319bd15bb1d0ce870060199, type: 3}
   - {fileID: 1507811972370413053, guid: 51fcd41068adeb412a5661e2212e90dd, type: 3}
   - {fileID: 1507811972370413053, guid: b12154ce97c9df9ad82b1ec00f6ab89d, type: 3}
-  - {fileID: 0}
+  - {fileID: 5686956855282689124, guid: 4fb408bdd994bd5e681d08755a1bed97, type: 3}
   - {fileID: 0}
   PlayerControllerClasses:
   - {fileID: 11400000, guid: 19494914a783b9aa49f6822e8a61aa06, type: 2}
   - {fileID: 11400000, guid: 7e616717ea1f6e2f6bdb90d053a662cf, type: 2}
+  - {fileID: 11400000, guid: 76db0cc2a0d7d677995ee2065e09ecb6, type: 2}
   localPlayerCharacter: {fileID: 0}
 --- !u!114 &5917810448728512710
 MonoBehaviour:
