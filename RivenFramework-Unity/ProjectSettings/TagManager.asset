@@ -17,9 +17,9 @@ TagManager:
   - 
   - Water
   - UI
-  - 
-  - 
-  - 
+  - Depth Layer 1
+  - Depth Layer 2
+  - Depth Layer 3
   - 
   - 
   - 
@@ -48,6 +48,7 @@ TagManager:
     uniqueID: 0
     locked: 0
   - name: Depth Layer 1
+<<<<<<< HEAD
     uniqueID: 57097535
     locked: 0
   - name: Depth Layer 2
@@ -55,6 +56,15 @@ TagManager:
     locked: 0
   - name: Depth Layer 3
     uniqueID: 2801147829
+=======
+    uniqueID: 3209954093
+    locked: 0
+  - name: Depth Layer 2
+    uniqueID: 2507068833
+    locked: 0
+  - name: Depth Layer 3
+    uniqueID: 445256555
+>>>>>>> 0c96630f4c7a85d4c2a49a2f636c88030a0850c5
     locked: 0
   - name: Trigger
     uniqueID: 871958853

@@ -31,7 +31,10 @@ public class LB_LevelEditor : MonoBehaviour
     private void Start()
     {
         gameInstance = FindObjectOfType<GameInstance>();
-        gameInstance.UI_ShowLevelEditor();
+        // I'm removing this and just making the Widget be pre-instantiated since the LevelEditor widget has SO MANY DANG REFERENCES IN THE CURRENT SCENE (P.S Don't tell Kevin)
+        // (Screw you past me!) ~Liz
+        // Oh boo-hoo, it's four references you dope! ~Future Liz
+        //gameInstance.UI_ShowLevelEditor();
     }
     
 
