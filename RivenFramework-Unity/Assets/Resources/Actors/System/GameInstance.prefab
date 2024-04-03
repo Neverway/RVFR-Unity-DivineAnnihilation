@@ -70,7 +70,6 @@ MonoBehaviour:
   PlayerControllerClasses:
   - {fileID: 11400000, guid: 19494914a783b9aa49f6822e8a61aa06, type: 2}
   - {fileID: 11400000, guid: 7e616717ea1f6e2f6bdb90d053a662cf, type: 2}
-  - {fileID: 11400000, guid: 76db0cc2a0d7d677995ee2065e09ecb6, type: 2}
   localPlayerCharacter: {fileID: 0}
 --- !u!114 &5917810448728512710
 MonoBehaviour:
@@ -101,14 +100,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   tileMemory: []
-<<<<<<< HEAD
-  assetMemory: []
-  spriteMemory: []
-  itemMemory: []
-  missingTileFallback: {fileID: 0}
-  missingObjectFallback: {fileID: 0}
-  missingSpriteFallback: {fileID: 0}
-=======
   assetMemory:
   - name: System
     assets:
@@ -132,7 +123,6 @@ MonoBehaviour:
   missingTileFallback: {fileID: 0}
   missingObjectFallback: {fileID: 5586017912021309343, guid: d4fb4183ed8441296b7ecd3e1ca6173f, type: 3}
   missingSpriteFallback: {fileID: 21300000, guid: 6557c4572c10cca909fd0c5446993926, type: 3}
->>>>>>> 0c96630f4c7a85d4c2a49a2f636c88030a0850c5
   tilemaps: []
   assetsRoot: {fileID: 0}
   filePath: 
