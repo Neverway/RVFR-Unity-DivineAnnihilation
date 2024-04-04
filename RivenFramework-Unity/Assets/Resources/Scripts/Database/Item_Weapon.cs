@@ -6,16 +6,21 @@
 //
 //=============================================================================
 
+using System;
 using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
 
-[CreateAssetMenu(fileName="Item_Utility", menuName="Neverway/ScriptableObjects/Items/Utility")]
-public class Item_Utility : Item
+[CreateAssetMenu(fileName="Item_Weapon", menuName="Neverway/ScriptableObjects/Items")]
+public class Item_Weapon : Item
 {
     //=-----------------=
     // Public Variables
     //=-----------------=
+    public float damage;
+    public Vector2 knockbackForce;
+    public float knockbackForceDuration;
+    public string effect;
 
 
     //=-----------------=
