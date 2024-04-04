@@ -3,7 +3,11 @@
 --- !u!78 &1
 TagManager:
   serializedVersion: 2
-  tags: []
+  tags:
+  - UserInterface
+  - AssetContainer
+  - TilemapContainer
+  - LoadingBar
   layers:
   - Default
   - TransparentFX
@@ -11,9 +15,9 @@ TagManager:
   - 
   - Water
   - UI
-  - 
-  - 
-  - 
+  - Depth Layer 1
+  - Depth Layer 2
+  - Depth Layer 3
   - 
   - 
   - 
@@ -40,4 +44,16 @@ TagManager:
   m_SortingLayers:
   - name: Default
     uniqueID: 0
+    locked: 0
+  - name: Depth Layer 1
+    uniqueID: 730212075
+    locked: 0
+  - name: Depth Layer 2
+    uniqueID: 667307367
+    locked: 0
+  - name: Depth Layer 3
+    uniqueID: 4206541681
+    locked: 0
+  - name: Trigger
+    uniqueID: 4084669591
     locked: 0

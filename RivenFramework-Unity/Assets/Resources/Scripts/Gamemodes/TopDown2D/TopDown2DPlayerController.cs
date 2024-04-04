@@ -62,7 +62,14 @@ public class TopDown2DPlayerController : PawnController
         if (_pawn.isPaused) return;
         
         // Switch between walk speed and sprint speed
-        _pawn.currentState.movementSpeed = topDown2DActions.Action.IsPressed() ? _pawn.currentState.movementSpeed*sprintingSpeedMultiplier : _pawn.defaultState.data.movementSpeed; 
+        if (topDown2DActions.Action.IsPressed())
+        {
+            _pawn.currentState.movementSpeed = 10;
+        }
+        else
+        {
+            _pawn.currentState.movementSpeed = 5; 
+        }
         
         // Cycle Actions
         if (pawnInventory)

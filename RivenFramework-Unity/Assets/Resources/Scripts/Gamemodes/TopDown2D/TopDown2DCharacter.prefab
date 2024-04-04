@@ -13,6 +13,7 @@ GameObject:
   - component: {fileID: 8401968303508907327}
   - component: {fileID: -675686362078588893}
   - component: {fileID: 8813495802315575642}
+  - component: {fileID: 2580904772827380271}
   m_Layer: 0
   m_Name: TopDown2DCharacter
   m_TagString: Untagged
@@ -112,7 +113,7 @@ SpriteRenderer:
   m_AutoUVMaxDistance: 0.5
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
-  m_SortingLayerID: 57097535
+  m_SortingLayerID: 730212075
   m_SortingLayer: 1
   m_SortingOrder: 0
   m_Sprite: {fileID: 21300000, guid: 7dfec4e8ff42c6879bcb75f704691d7c, type: 3}
@@ -174,6 +175,27 @@ Animator:
   m_AllowConstantClipSamplingOptimization: 1
   m_KeepAnimatorStateOnDisable: 0
   m_WriteDefaultValuesOnDisable: 0
+--- !u!114 &2580904772827380271
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2222235509574482790}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a5cbf1ec37a7a78f997fcfff3fa288a5, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  depthLayer: 0
+  assignZDepthToRoot: 1
+  targetedColliders:
+  - {fileID: 597629023199305548}
+  targetedSpriteRenderers:
+  - {fileID: 8401968303508907327}
+  - {fileID: 3233273253757540188}
+  fallTime: 0
+  isFalling: 0
 --- !u!1 &3708908881907885430
 GameObject:
   m_ObjectHideFlags: 0
@@ -410,11 +432,25 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    - target: {fileID: 6364212125324824026, guid: e759ce1ae1b2a171c9c8abf066ebbcdf, type: 3}
+      propertyPath: m_Enabled
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6990171584423679041, guid: e759ce1ae1b2a171c9c8abf066ebbcdf, type: 3}
+      propertyPath: m_Enabled
+      value: 0
+      objectReference: {fileID: 0}
+    m_RemovedComponents:
+    - {fileID: 7202456376356060077, guid: e759ce1ae1b2a171c9c8abf066ebbcdf, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: e759ce1ae1b2a171c9c8abf066ebbcdf, type: 3}
+--- !u!61 &597629023199305548 stripped
+BoxCollider2D:
+  m_CorrespondingSourceObject: {fileID: 5914679811571600663, guid: e759ce1ae1b2a171c9c8abf066ebbcdf, type: 3}
+  m_PrefabInstance: {fileID: 6511674674251059803}
+  m_PrefabAsset: {fileID: 0}
 --- !u!4 &6733766554175226057 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 517131777796543122, guid: e759ce1ae1b2a171c9c8abf066ebbcdf, type: 3}
