@@ -5,9 +5,9 @@ TagManager:
   serializedVersion: 2
   tags:
   - UserInterface
-  - AssetContainer
-  - TilemapContainer
   - LoadingBar
+  - TilemapContainer
+  - AssetContainer
   layers:
   - Default
   - TransparentFX
@@ -46,14 +46,14 @@ TagManager:
     uniqueID: 0
     locked: 0
   - name: Depth Layer 1
-    uniqueID: 730212075
+    uniqueID: 3209954093
     locked: 0
   - name: Depth Layer 2
-    uniqueID: 667307367
+    uniqueID: 2507068833
     locked: 0
   - name: Depth Layer 3
-    uniqueID: 4206541681
+    uniqueID: 445256555
     locked: 0
   - name: Trigger
-    uniqueID: 4084669591
+    uniqueID: 871958853
     locked: 0

@@ -20,7 +20,6 @@ public class PawnController_Default : PawnController
     //=-----------------=
     // Private Variables
     //=-----------------=
-    [HideInInspector] public Vector2 faceDirection; // DA variable to keep track of the entities last facing direction, so we can assign it to the animator
 
 
     //=-----------------=
