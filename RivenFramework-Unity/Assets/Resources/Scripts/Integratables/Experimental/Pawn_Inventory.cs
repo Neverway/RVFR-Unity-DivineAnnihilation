@@ -145,7 +145,7 @@ public class Pawn_Inventory : MonoBehaviour
         if (equippedItems[currentAction] is Item_Weapon itemWeapon)
         {
             // spawn a generic bladed weapon,
-            var liveItem = Instantiate(bladedWeaponPrefab, this.transform.position, pawn.faceDirection, this.transform);
+            var liveItem = Instantiate(bladedWeaponPrefab, this.transform.position, pawn.faceRotation, this.transform);
             // set the depth layer
             liveItem.GetComponent<Object_DepthAssigner>().depthLayer = GetComponent<Object_DepthAssigner>().depthLayer;
             // set the graphic,
@@ -185,7 +185,7 @@ public class Pawn_Inventory : MonoBehaviour
         else if (equippedItems[currentAction] is Item_Utility_Throwable itemUtilityThrowable)
         {
             // spawn a generic bladed weapon,
-            var liveItem = Instantiate(throwableUtilityPrefab, this.transform.position, pawn.faceDirection);
+            var liveItem = Instantiate(throwableUtilityPrefab, this.transform.position, pawn.faceRotation);
             // set the depth layer
             liveItem.GetComponent<Object_DepthAssigner>().depthLayer = GetComponent<Object_DepthAssigner>().depthLayer;
             // set the graphic,

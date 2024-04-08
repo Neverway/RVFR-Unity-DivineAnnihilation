@@ -1773,7 +1773,7 @@
         {
             "layer": 0,
             "layerID": "",
-            "id": "prop_light_sun",
+            "id": "",
             "uniqueId": 0,
             "position": {
                 "x": 0,
@@ -1782,7 +1782,166 @@
             },
             "unsnappedPosition": {
                 "x": 0.0,
-                "y": 4.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "assetData": [
+                {
+                    "name": "depthLayer",
+                    "type": "System.Int32",
+                    "value": "1"
+                },
+                {
+                    "name": "scaleX",
+                    "type": "System.Single",
+                    "value": "1"
+                },
+                {
+                    "name": "scaleY",
+                    "type": "System.Single",
+                    "value": "1"
+                },
+                {
+                    "name": "positionOffsetX",
+                    "type": "System.Single",
+                    "value": "0"
+                },
+                {
+                    "name": "positionOffsetY",
+                    "type": "System.Single",
+                    "value": "0"
+                },
+                {
+                    "name": "intensity",
+                    "type": "System.Single",
+                    "value": "1"
+                },
+                {
+                    "name": "range",
+                    "type": "System.Single",
+                    "value": "15"
+                },
+                {
+                    "name": "colorRed",
+                    "type": "System.Single",
+                    "value": "1"
+                },
+                {
+                    "name": "colorGreen",
+                    "type": "System.Single",
+                    "value": "0.7058824"
+                },
+                {
+                    "name": "colorBlue",
+                    "type": "System.Single",
+                    "value": "0.3176471"
+                }
+            ]
+        },
+        {
+            "layer": 0,
+            "layerID": "",
+            "id": "",
+            "uniqueId": 0,
+            "position": {
+                "x": 0,
+                "y": 0,
+                "z": 0
+            },
+            "unsnappedPosition": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "assetData": [
+                {
+                    "name": "depthLayer",
+                    "type": "System.Int32",
+                    "value": "1"
+                },
+                {
+                    "name": "scaleX",
+                    "type": "System.Single",
+                    "value": "1"
+                },
+                {
+                    "name": "scaleY",
+                    "type": "System.Single",
+                    "value": "1"
+                },
+                {
+                    "name": "positionOffsetX",
+                    "type": "System.Single",
+                    "value": "0"
+                },
+                {
+                    "name": "positionOffsetY",
+                    "type": "System.Single",
+                    "value": "0"
+                },
+                {
+                    "name": "intensity",
+                    "type": "System.Single",
+                    "value": "1"
+                },
+                {
+                    "name": "range",
+                    "type": "System.Single",
+                    "value": "15"
+                },
+                {
+                    "name": "colorRed",
+                    "type": "System.Single",
+                    "value": "1"
+                },
+                {
+                    "name": "colorGreen",
+                    "type": "System.Single",
+                    "value": "0.7058824"
+                },
+                {
+                    "name": "colorBlue",
+                    "type": "System.Single",
+                    "value": "0.3176471"
+                }
+            ]
+        },
+        {
+            "layer": 0,
+            "layerID": "",
+            "id": "",
+            "uniqueId": 0,
+            "position": {
+                "x": 0,
+                "y": 0,
+                "z": 0
+            },
+            "unsnappedPosition": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "assetData": [
+                {
+                    "name": "playerStartFilter",
+                    "type": "System.String",
+                    "value": ""
+                }
+            ]
+        },
+        {
+            "layer": 0,
+            "layerID": "",
+            "id": "",
+            "uniqueId": 0,
+            "position": {
+                "x": 0,
+                "y": 0,
+                "z": 0
+            },
+            "unsnappedPosition": {
+                "x": 0.0,
+                "y": 0.0,
                 "z": 0.0
             },
             "assetData": [
@@ -1835,165 +1994,6 @@
                     "name": "colorBlue",
                     "type": "System.Single",
                     "value": "0.9"
-                }
-            ]
-        },
-        {
-            "layer": 0,
-            "layerID": "",
-            "id": "prop_logic_playerstart",
-            "uniqueId": 0,
-            "position": {
-                "x": 0,
-                "y": 0,
-                "z": 0
-            },
-            "unsnappedPosition": {
-                "x": 1.0,
-                "y": 1.0,
-                "z": 0.0
-            },
-            "assetData": [
-                {
-                    "name": "playerStartFilter",
-                    "type": "System.String",
-                    "value": ""
-                }
-            ]
-        },
-        {
-            "layer": 0,
-            "layerID": "",
-            "id": "prop_light_point",
-            "uniqueId": 0,
-            "position": {
-                "x": 0,
-                "y": 0,
-                "z": 0
-            },
-            "unsnappedPosition": {
-                "x": 1.0,
-                "y": -2.0,
-                "z": -1.0
-            },
-            "assetData": [
-                {
-                    "name": "depthLayer",
-                    "type": "System.Int32",
-                    "value": "1"
-                },
-                {
-                    "name": "scaleX",
-                    "type": "System.Single",
-                    "value": "1"
-                },
-                {
-                    "name": "scaleY",
-                    "type": "System.Single",
-                    "value": "1"
-                },
-                {
-                    "name": "positionOffsetX",
-                    "type": "System.Single",
-                    "value": "0"
-                },
-                {
-                    "name": "positionOffsetY",
-                    "type": "System.Single",
-                    "value": "0"
-                },
-                {
-                    "name": "intensity",
-                    "type": "System.Single",
-                    "value": "1"
-                },
-                {
-                    "name": "range",
-                    "type": "System.Single",
-                    "value": "15"
-                },
-                {
-                    "name": "colorRed",
-                    "type": "System.Single",
-                    "value": "1"
-                },
-                {
-                    "name": "colorGreen",
-                    "type": "System.Single",
-                    "value": "0.7058824"
-                },
-                {
-                    "name": "colorBlue",
-                    "type": "System.Single",
-                    "value": "0.3176471"
-                }
-            ]
-        },
-        {
-            "layer": 0,
-            "layerID": "",
-            "id": "prop_light_point",
-            "uniqueId": 0,
-            "position": {
-                "x": 0,
-                "y": 0,
-                "z": 0
-            },
-            "unsnappedPosition": {
-                "x": -3.0,
-                "y": 2.0,
-                "z": -1.0
-            },
-            "assetData": [
-                {
-                    "name": "depthLayer",
-                    "type": "System.Int32",
-                    "value": "1"
-                },
-                {
-                    "name": "scaleX",
-                    "type": "System.Single",
-                    "value": "1"
-                },
-                {
-                    "name": "scaleY",
-                    "type": "System.Single",
-                    "value": "1"
-                },
-                {
-                    "name": "positionOffsetX",
-                    "type": "System.Single",
-                    "value": "0"
-                },
-                {
-                    "name": "positionOffsetY",
-                    "type": "System.Single",
-                    "value": "0"
-                },
-                {
-                    "name": "intensity",
-                    "type": "System.Single",
-                    "value": "1"
-                },
-                {
-                    "name": "range",
-                    "type": "System.Single",
-                    "value": "15"
-                },
-                {
-                    "name": "colorRed",
-                    "type": "System.Single",
-                    "value": "1"
-                },
-                {
-                    "name": "colorGreen",
-                    "type": "System.Single",
-                    "value": "0.7058824"
-                },
-                {
-                    "name": "colorBlue",
-                    "type": "System.Single",
-                    "value": "0.3176471"
                 }
             ]
         }

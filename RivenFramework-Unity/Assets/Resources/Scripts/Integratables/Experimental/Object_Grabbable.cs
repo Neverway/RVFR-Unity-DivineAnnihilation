@@ -49,7 +49,7 @@ public class Object_Grabbable : MonoBehaviour
     //=-----------------=
     private Vector3 GetTargetPawnOffset()
     {
-        var facingDirection = GetFaceDirectionFromQuaternion(targetPawn.faceDirection, -90);
+        var facingDirection = GetFaceDirectionFromQuaternion(targetPawn.faceRotation, -90);
         switch (facingDirection.y)
         {
             case (1):

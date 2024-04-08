@@ -201,7 +201,7 @@ MonoBehaviour:
   - {fileID: 1507811972370413053, guid: aebdf1af0319bd15bb1d0ce870060199, type: 3}
   - {fileID: 1507811972370413053, guid: 51fcd41068adeb412a5661e2212e90dd, type: 3}
   - {fileID: 1507811972370413053, guid: b12154ce97c9df9ad82b1ec00f6ab89d, type: 3}
-  - {fileID: 0}
+  - {fileID: 1013917173664393476, guid: 6cb283cacb03e0c8985e3bc2cf2a69fc, type: 3}
   - {fileID: 0}
   PlayerControllerClasses:
   - {fileID: 11400000, guid: 02844299f83062e3688fb3e76ac2692a, type: 2}

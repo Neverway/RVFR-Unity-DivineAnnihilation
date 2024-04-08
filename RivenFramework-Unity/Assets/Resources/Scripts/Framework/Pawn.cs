@@ -42,7 +42,8 @@ public class Pawn : MonoBehaviour
     // Reference Variables
     //=-----------------=
     private GameInstance gameInstance;
-    public Quaternion faceDirection; // Imported from old system
+    public Vector2 faceDirection; // Imported from old system
+    public Quaternion faceRotation; // Imported from old system
 
 
     //=-----------------=
