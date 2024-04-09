@@ -1,0 +1,3837 @@
+{
+    "tiles": [
+        {
+            "layer": 0,
+            "layerID": "L1 Ground",
+            "assetId": "dev_ground",
+            "uniqueInstanceId": 0,
+            "tilePosition": {
+                "x": -7,
+                "y": -6,
+                "z": 0
+            },
+            "worldPosition": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "assetData": []
+        },
+        {
+            "layer": 0,
+            "layerID": "L1 Ground",
+            "assetId": "dev_ground",
+            "uniqueInstanceId": 0,
+            "tilePosition": {
+                "x": -7,
+                "y": -5,
+                "z": 0
+            },
+            "worldPosition": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "assetData": []
+        },
+        {
+            "layer": 0,
+            "layerID": "L1 Ground",
+            "assetId": "dev_ground",
+            "uniqueInstanceId": 0,
+            "tilePosition": {
+                "x": -7,
+                "y": -4,
+                "z": 0
+            },
+            "worldPosition": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "assetData": []
+        },
+        {
+            "layer": 0,
+            "layerID": "L1 Ground",
+            "assetId": "dev_ground",
+            "uniqueInstanceId": 0,
+            "tilePosition": {
+                "x": -7,
+                "y": -3,
+                "z": 0
+            },
+            "worldPosition": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "assetData": []
+        },
+        {
+            "layer": 0,
+            "layerID": "L1 Ground",
+            "assetId": "dev_ground",
+            "uniqueInstanceId": 0,
+            "tilePosition": {
+                "x": -7,
+                "y": -2,
+                "z": 0
+            },
+            "worldPosition": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "assetData": []
+        },
+        {
+            "layer": 0,
+            "layerID": "L1 Ground",
+            "assetId": "dev_ground",
+            "uniqueInstanceId": 0,
+            "tilePosition": {
+                "x": -7,
+                "y": -1,
+                "z": 0
+            },
+            "worldPosition": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "assetData": []
+        },
+        {
+            "layer": 0,
+            "layerID": "L1 Ground",
+            "assetId": "dev_ground",
+            "uniqueInstanceId": 0,
+            "tilePosition": {
+                "x": -7,
+                "y": 0,
+                "z": 0
+            },
+            "worldPosition": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "assetData": []
+        },
+        {
+            "layer": 0,
+            "layerID": "L1 Ground",
+            "assetId": "dev_ground",
+            "uniqueInstanceId": 0,
+            "tilePosition": {
+                "x": -7,
+                "y": 1,
+                "z": 0
+            },
+            "worldPosition": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "assetData": []
+        },
+        {
+            "layer": 0,
+            "layerID": "L1 Ground",
+            "assetId": "dev_ground",
+            "uniqueInstanceId": 0,
+            "tilePosition": {
+                "x": -7,
+                "y": 2,
+                "z": 0
+            },
+            "worldPosition": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "assetData": []
+        },
+        {
+            "layer": 0,
+            "layerID": "L1 Ground",
+            "assetId": "dev_ground",
+            "uniqueInstanceId": 0,
+            "tilePosition": {
+                "x": -7,
+                "y": 3,
+                "z": 0
+            },
+            "worldPosition": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "assetData": []
+        },
+        {
+            "layer": 0,
+            "layerID": "L1 Ground",
+            "assetId": "dev_ground",
+            "uniqueInstanceId": 0,
+            "tilePosition": {
+                "x": -6,
+                "y": -6,
+                "z": 0
+            },
+            "worldPosition": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "assetData": []
+        },
+        {
+            "layer": 0,
+            "layerID": "L1 Ground",
+            "assetId": "dev_ground",
+            "uniqueInstanceId": 0,
+            "tilePosition": {
+                "x": -6,
+                "y": -5,
+                "z": 0
+            },
+            "worldPosition": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "assetData": []
+        },
+        {
+            "layer": 0,
+            "layerID": "L1 Ground",
+            "assetId": "dev_ground",
+            "uniqueInstanceId": 0,
+            "tilePosition": {
+                "x": -6,
+                "y": -4,
+                "z": 0
+            },
+            "worldPosition": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "assetData": []
+        },
+        {
+            "layer": 0,
+            "layerID": "L1 Ground",
+            "assetId": "dev_ground",
+            "uniqueInstanceId": 0,
+            "tilePosition": {
+                "x": -6,
+                "y": -3,
+                "z": 0
+            },
+            "worldPosition": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "assetData": []
+        },
+        {
+            "layer": 0,
+            "layerID": "L1 Ground",
+            "assetId": "dev_ground",
+            "uniqueInstanceId": 0,
+            "tilePosition": {
+                "x": -6,
+                "y": -2,
+                "z": 0
+            },
+            "worldPosition": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "assetData": []
+        },
+        {
+            "layer": 0,
+            "layerID": "L1 Ground",
+            "assetId": "dev_ground",
+            "uniqueInstanceId": 0,
+            "tilePosition": {
+                "x": -6,
+                "y": -1,
+                "z": 0
+            },
+            "worldPosition": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "assetData": []
+        },
+        {
+            "layer": 0,
+            "layerID": "L1 Ground",
+            "assetId": "dev_ground",
+            "uniqueInstanceId": 0,
+            "tilePosition": {
+                "x": -6,
+                "y": 0,
+                "z": 0
+            },
+            "worldPosition": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "assetData": []
+        },
+        {
+            "layer": 0,
+            "layerID": "L1 Ground",
+            "assetId": "dev_ground",
+            "uniqueInstanceId": 0,
+            "tilePosition": {
+                "x": -6,
+                "y": 1,
+                "z": 0
+            },
+            "worldPosition": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "assetData": []
+        },
+        {
+            "layer": 0,
+            "layerID": "L1 Ground",
+            "assetId": "dev_ground",
+            "uniqueInstanceId": 0,
+            "tilePosition": {
+                "x": -6,
+                "y": 2,
+                "z": 0
+            },
+            "worldPosition": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "assetData": []
+        },
+        {
+            "layer": 0,
+            "layerID": "L1 Ground",
+            "assetId": "dev_ground",
+            "uniqueInstanceId": 0,
+            "tilePosition": {
+                "x": -6,
+                "y": 3,
+                "z": 0
+            },
+            "worldPosition": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "assetData": []
+        },
+        {
+            "layer": 0,
+            "layerID": "L1 Ground",
+            "assetId": "dev_ground",
+            "uniqueInstanceId": 0,
+            "tilePosition": {
+                "x": -5,
+                "y": -6,
+                "z": 0
+            },
+            "worldPosition": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "assetData": []
+        },
+        {
+            "layer": 0,
+            "layerID": "L1 Ground",
+            "assetId": "dev_ground",
+            "uniqueInstanceId": 0,
+            "tilePosition": {
+                "x": -5,
+                "y": -5,
+                "z": 0
+            },
+            "worldPosition": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "assetData": []
+        },
+        {
+            "layer": 0,
+            "layerID": "L1 Ground",
+            "assetId": "dev_ground",
+            "uniqueInstanceId": 0,
+            "tilePosition": {
+                "x": -5,
+                "y": -4,
+                "z": 0
+            },
+            "worldPosition": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "assetData": []
+        },
+        {
+            "layer": 0,
+            "layerID": "L1 Ground",
+            "assetId": "dev_ground",
+            "uniqueInstanceId": 0,
+            "tilePosition": {
+                "x": -5,
+                "y": -3,
+                "z": 0
+            },
+            "worldPosition": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "assetData": []
+        },
+        {
+            "layer": 0,
+            "layerID": "L1 Ground",
+            "assetId": "dev_ground",
+            "uniqueInstanceId": 0,
+            "tilePosition": {
+                "x": -5,
+                "y": -2,
+                "z": 0
+            },
+            "worldPosition": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "assetData": []
+        },
+        {
+            "layer": 0,
+            "layerID": "L1 Ground",
+            "assetId": "dev_ground",
+            "uniqueInstanceId": 0,
+            "tilePosition": {
+                "x": -5,
+                "y": -1,
+                "z": 0
+            },
+            "worldPosition": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "assetData": []
+        },
+        {
+            "layer": 0,
+            "layerID": "L1 Ground",
+            "assetId": "dev_ground",
+            "uniqueInstanceId": 0,
+            "tilePosition": {
+                "x": -5,
+                "y": 0,
+                "z": 0
+            },
+            "worldPosition": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "assetData": []
+        },
+        {
+            "layer": 0,
+            "layerID": "L1 Ground",
+            "assetId": "dev_ground",
+            "uniqueInstanceId": 0,
+            "tilePosition": {
+                "x": -5,
+                "y": 1,
+                "z": 0
+            },
+            "worldPosition": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "assetData": []
+        },
+        {
+            "layer": 0,
+            "layerID": "L1 Ground",
+            "assetId": "dev_ground",
+            "uniqueInstanceId": 0,
+            "tilePosition": {
+                "x": -5,
+                "y": 2,
+                "z": 0
+            },
+            "worldPosition": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "assetData": []
+        },
+        {
+            "layer": 0,
+            "layerID": "L1 Ground",
+            "assetId": "dev_ground",
+            "uniqueInstanceId": 0,
+            "tilePosition": {
+                "x": -5,
+                "y": 3,
+                "z": 0
+            },
+            "worldPosition": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "assetData": []
+        },
+        {
+            "layer": 0,
+            "layerID": "L1 Ground",
+            "assetId": "dev_ground",
+            "uniqueInstanceId": 0,
+            "tilePosition": {
+                "x": -4,
+                "y": -6,
+                "z": 0
+            },
+            "worldPosition": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "assetData": []
+        },
+        {
+            "layer": 0,
+            "layerID": "L1 Ground",
+            "assetId": "dev_ground",
+            "uniqueInstanceId": 0,
+            "tilePosition": {
+                "x": -4,
+                "y": -5,
+                "z": 0
+            },
+            "worldPosition": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "assetData": []
+        },
+        {
+            "layer": 0,
+            "layerID": "L1 Ground",
+            "assetId": "dev_ground",
+            "uniqueInstanceId": 0,
+            "tilePosition": {
+                "x": -4,
+                "y": -4,
+                "z": 0
+            },
+            "worldPosition": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "assetData": []
+        },
+        {
+            "layer": 0,
+            "layerID": "L1 Ground",
+            "assetId": "dev_ground",
+            "uniqueInstanceId": 0,
+            "tilePosition": {
+                "x": -4,
+                "y": -3,
+                "z": 0
+            },
+            "worldPosition": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "assetData": []
+        },
+        {
+            "layer": 0,
+            "layerID": "L1 Ground",
+            "assetId": "dev_ground",
+            "uniqueInstanceId": 0,
+            "tilePosition": {
+                "x": -4,
+                "y": -2,
+                "z": 0
+            },
+            "worldPosition": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "assetData": []
+        },
+        {
+            "layer": 0,
+            "layerID": "L1 Ground",
+            "assetId": "dev_ground",
+            "uniqueInstanceId": 0,
+            "tilePosition": {
+                "x": -4,
+                "y": -1,
+                "z": 0
+            },
+            "worldPosition": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "assetData": []
+        },
+        {
+            "layer": 0,
+            "layerID": "L1 Ground",
+            "assetId": "dev_ground",
+            "uniqueInstanceId": 0,
+            "tilePosition": {
+                "x": -4,
+                "y": 0,
+                "z": 0
+            },
+            "worldPosition": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "assetData": []
+        },
+        {
+            "layer": 0,
+            "layerID": "L1 Ground",
+            "assetId": "dev_ground",
+            "uniqueInstanceId": 0,
+            "tilePosition": {
+                "x": -4,
+                "y": 1,
+                "z": 0
+            },
+            "worldPosition": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "assetData": []
+        },
+        {
+            "layer": 0,
+            "layerID": "L1 Ground",
+            "assetId": "dev_ground",
+            "uniqueInstanceId": 0,
+            "tilePosition": {
+                "x": -4,
+                "y": 2,
+                "z": 0
+            },
+            "worldPosition": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "assetData": []
+        },
+        {
+            "layer": 0,
+            "layerID": "L1 Ground",
+            "assetId": "dev_ground",
+            "uniqueInstanceId": 0,
+            "tilePosition": {
+                "x": -4,
+                "y": 3,
+                "z": 0
+            },
+            "worldPosition": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "assetData": []
+        },
+        {
+            "layer": 0,
+            "layerID": "L1 Ground",
+            "assetId": "dev_ground",
+            "uniqueInstanceId": 0,
+            "tilePosition": {
+                "x": -3,
+                "y": -6,
+                "z": 0
+            },
+            "worldPosition": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "assetData": []
+        },
+        {
+            "layer": 0,
+            "layerID": "L1 Ground",
+            "assetId": "dev_ground",
+            "uniqueInstanceId": 0,
+            "tilePosition": {
+                "x": -3,
+                "y": -5,
+                "z": 0
+            },
+            "worldPosition": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "assetData": []
+        },
+        {
+            "layer": 0,
+            "layerID": "L1 Ground",
+            "assetId": "dev_ground",
+            "uniqueInstanceId": 0,
+            "tilePosition": {
+                "x": -3,
+                "y": -4,
+                "z": 0
+            },
+            "worldPosition": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "assetData": []
+        },
+        {
+            "layer": 0,
+            "layerID": "L1 Ground",
+            "assetId": "dev_ground",
+            "uniqueInstanceId": 0,
+            "tilePosition": {
+                "x": -3,
+                "y": -3,
+                "z": 0
+            },
+            "worldPosition": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "assetData": []
+        },
+        {
+            "layer": 0,
+            "layerID": "L1 Ground",
+            "assetId": "dev_ground",
+            "uniqueInstanceId": 0,
+            "tilePosition": {
+                "x": -3,
+                "y": -2,
+                "z": 0
+            },
+            "worldPosition": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "assetData": []
+        },
+        {
+            "layer": 0,
+            "layerID": "L1 Ground",
+            "assetId": "dev_ground",
+            "uniqueInstanceId": 0,
+            "tilePosition": {
+                "x": -3,
+                "y": -1,
+                "z": 0
+            },
+            "worldPosition": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "assetData": []
+        },
+        {
+            "layer": 0,
+            "layerID": "L1 Ground",
+            "assetId": "dev_ground",
+            "uniqueInstanceId": 0,
+            "tilePosition": {
+                "x": -3,
+                "y": 0,
+                "z": 0
+            },
+            "worldPosition": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "assetData": []
+        },
+        {
+            "layer": 0,
+            "layerID": "L1 Ground",
+            "assetId": "dev_ground",
+            "uniqueInstanceId": 0,
+            "tilePosition": {
+                "x": -3,
+                "y": 1,
+                "z": 0
+            },
+            "worldPosition": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "assetData": []
+        },
+        {
+            "layer": 0,
+            "layerID": "L1 Ground",
+            "assetId": "dev_ground",
+            "uniqueInstanceId": 0,
+            "tilePosition": {
+                "x": -3,
+                "y": 2,
+                "z": 0
+            },
+            "worldPosition": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "assetData": []
+        },
+        {
+            "layer": 0,
+            "layerID": "L1 Ground",
+            "assetId": "dev_ground",
+            "uniqueInstanceId": 0,
+            "tilePosition": {
+                "x": -3,
+                "y": 3,
+                "z": 0
+            },
+            "worldPosition": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "assetData": []
+        },
+        {
+            "layer": 0,
+            "layerID": "L1 Ground",
+            "assetId": "dev_ground",
+            "uniqueInstanceId": 0,
+            "tilePosition": {
+                "x": -2,
+                "y": -6,
+                "z": 0
+            },
+            "worldPosition": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "assetData": []
+        },
+        {
+            "layer": 0,
+            "layerID": "L1 Ground",
+            "assetId": "dev_ground",
+            "uniqueInstanceId": 0,
+            "tilePosition": {
+                "x": -2,
+                "y": -5,
+                "z": 0
+            },
+            "worldPosition": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "assetData": []
+        },
+        {
+            "layer": 0,
+            "layerID": "L1 Ground",
+            "assetId": "dev_ground",
+            "uniqueInstanceId": 0,
+            "tilePosition": {
+                "x": -2,
+                "y": -4,
+                "z": 0
+            },
+            "worldPosition": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "assetData": []
+        },
+        {
+            "layer": 0,
+            "layerID": "L1 Ground",
+            "assetId": "dev_ground",
+            "uniqueInstanceId": 0,
+            "tilePosition": {
+                "x": -2,
+                "y": -3,
+                "z": 0
+            },
+            "worldPosition": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "assetData": []
+        },
+        {
+            "layer": 0,
+            "layerID": "L1 Ground",
+            "assetId": "dev_ground",
+            "uniqueInstanceId": 0,
+            "tilePosition": {
+                "x": -2,
+                "y": -2,
+                "z": 0
+            },
+            "worldPosition": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "assetData": []
+        },
+        {
+            "layer": 0,
+            "layerID": "L1 Ground",
+            "assetId": "dev_ground",
+            "uniqueInstanceId": 0,
+            "tilePosition": {
+                "x": -2,
+                "y": -1,
+                "z": 0
+            },
+            "worldPosition": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "assetData": []
+        },
+        {
+            "layer": 0,
+            "layerID": "L1 Ground",
+            "assetId": "dev_ground",
+            "uniqueInstanceId": 0,
+            "tilePosition": {
+                "x": -2,
+                "y": 0,
+                "z": 0
+            },
+            "worldPosition": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "assetData": []
+        },
+        {
+            "layer": 0,
+            "layerID": "L1 Ground",
+            "assetId": "dev_ground",
+            "uniqueInstanceId": 0,
+            "tilePosition": {
+                "x": -2,
+                "y": 1,
+                "z": 0
+            },
+            "worldPosition": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "assetData": []
+        },
+        {
+            "layer": 0,
+            "layerID": "L1 Ground",
+            "assetId": "dev_ground",
+            "uniqueInstanceId": 0,
+            "tilePosition": {
+                "x": -2,
+                "y": 2,
+                "z": 0
+            },
+            "worldPosition": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "assetData": []
+        },
+        {
+            "layer": 0,
+            "layerID": "L1 Ground",
+            "assetId": "dev_ground",
+            "uniqueInstanceId": 0,
+            "tilePosition": {
+                "x": -2,
+                "y": 3,
+                "z": 0
+            },
+            "worldPosition": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "assetData": []
+        },
+        {
+            "layer": 0,
+            "layerID": "L1 Ground",
+            "assetId": "dev_ground",
+            "uniqueInstanceId": 0,
+            "tilePosition": {
+                "x": -1,
+                "y": -6,
+                "z": 0
+            },
+            "worldPosition": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "assetData": []
+        },
+        {
+            "layer": 0,
+            "layerID": "L1 Ground",
+            "assetId": "dev_ground",
+            "uniqueInstanceId": 0,
+            "tilePosition": {
+                "x": -1,
+                "y": -5,
+                "z": 0
+            },
+            "worldPosition": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "assetData": []
+        },
+        {
+            "layer": 0,
+            "layerID": "L1 Ground",
+            "assetId": "dev_ground",
+            "uniqueInstanceId": 0,
+            "tilePosition": {
+                "x": -1,
+                "y": -4,
+                "z": 0
+            },
+            "worldPosition": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "assetData": []
+        },
+        {
+            "layer": 0,
+            "layerID": "L1 Ground",
+            "assetId": "dev_ground",
+            "uniqueInstanceId": 0,
+            "tilePosition": {
+                "x": -1,
+                "y": -3,
+                "z": 0
+            },
+            "worldPosition": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "assetData": []
+        },
+        {
+            "layer": 0,
+            "layerID": "L1 Ground",
+            "assetId": "dev_ground",
+            "uniqueInstanceId": 0,
+            "tilePosition": {
+                "x": -1,
+                "y": -2,
+                "z": 0
+            },
+            "worldPosition": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "assetData": []
+        },
+        {
+            "layer": 0,
+            "layerID": "L1 Ground",
+            "assetId": "dev_ground",
+            "uniqueInstanceId": 0,
+            "tilePosition": {
+                "x": -1,
+                "y": -1,
+                "z": 0
+            },
+            "worldPosition": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "assetData": []
+        },
+        {
+            "layer": 0,
+            "layerID": "L1 Ground",
+            "assetId": "dev_ground",
+            "uniqueInstanceId": 0,
+            "tilePosition": {
+                "x": -1,
+                "y": 0,
+                "z": 0
+            },
+            "worldPosition": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "assetData": []
+        },
+        {
+            "layer": 0,
+            "layerID": "L1 Ground",
+            "assetId": "dev_ground",
+            "uniqueInstanceId": 0,
+            "tilePosition": {
+                "x": -1,
+                "y": 1,
+                "z": 0
+            },
+            "worldPosition": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "assetData": []
+        },
+        {
+            "layer": 0,
+            "layerID": "L1 Ground",
+            "assetId": "dev_ground",
+            "uniqueInstanceId": 0,
+            "tilePosition": {
+                "x": -1,
+                "y": 2,
+                "z": 0
+            },
+            "worldPosition": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "assetData": []
+        },
+        {
+            "layer": 0,
+            "layerID": "L1 Ground",
+            "assetId": "dev_ground",
+            "uniqueInstanceId": 0,
+            "tilePosition": {
+                "x": -1,
+                "y": 3,
+                "z": 0
+            },
+            "worldPosition": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "assetData": []
+        },
+        {
+            "layer": 0,
+            "layerID": "L1 Ground",
+            "assetId": "dev_ground",
+            "uniqueInstanceId": 0,
+            "tilePosition": {
+                "x": 0,
+                "y": -6,
+                "z": 0
+            },
+            "worldPosition": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "assetData": []
+        },
+        {
+            "layer": 0,
+            "layerID": "L1 Ground",
+            "assetId": "dev_ground",
+            "uniqueInstanceId": 0,
+            "tilePosition": {
+                "x": 0,
+                "y": -5,
+                "z": 0
+            },
+            "worldPosition": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "assetData": []
+        },
+        {
+            "layer": 0,
+            "layerID": "L1 Ground",
+            "assetId": "dev_ground",
+            "uniqueInstanceId": 0,
+            "tilePosition": {
+                "x": 0,
+                "y": -4,
+                "z": 0
+            },
+            "worldPosition": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "assetData": []
+        },
+        {
+            "layer": 0,
+            "layerID": "L1 Ground",
+            "assetId": "dev_ground",
+            "uniqueInstanceId": 0,
+            "tilePosition": {
+                "x": 0,
+                "y": -3,
+                "z": 0
+            },
+            "worldPosition": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "assetData": []
+        },
+        {
+            "layer": 0,
+            "layerID": "L1 Ground",
+            "assetId": "dev_ground",
+            "uniqueInstanceId": 0,
+            "tilePosition": {
+                "x": 0,
+                "y": -2,
+                "z": 0
+            },
+            "worldPosition": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "assetData": []
+        },
+        {
+            "layer": 0,
+            "layerID": "L1 Ground",
+            "assetId": "dev_ground",
+            "uniqueInstanceId": 0,
+            "tilePosition": {
+                "x": 0,
+                "y": -1,
+                "z": 0
+            },
+            "worldPosition": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "assetData": []
+        },
+        {
+            "layer": 0,
+            "layerID": "L1 Ground",
+            "assetId": "dev_ground",
+            "uniqueInstanceId": 0,
+            "tilePosition": {
+                "x": 0,
+                "y": 0,
+                "z": 0
+            },
+            "worldPosition": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "assetData": []
+        },
+        {
+            "layer": 0,
+            "layerID": "L1 Ground",
+            "assetId": "dev_ground",
+            "uniqueInstanceId": 0,
+            "tilePosition": {
+                "x": 0,
+                "y": 1,
+                "z": 0
+            },
+            "worldPosition": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "assetData": []
+        },
+        {
+            "layer": 0,
+            "layerID": "L1 Ground",
+            "assetId": "dev_ground",
+            "uniqueInstanceId": 0,
+            "tilePosition": {
+                "x": 0,
+                "y": 2,
+                "z": 0
+            },
+            "worldPosition": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "assetData": []
+        },
+        {
+            "layer": 0,
+            "layerID": "L1 Ground",
+            "assetId": "dev_ground",
+            "uniqueInstanceId": 0,
+            "tilePosition": {
+                "x": 0,
+                "y": 3,
+                "z": 0
+            },
+            "worldPosition": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "assetData": []
+        },
+        {
+            "layer": 0,
+            "layerID": "L1 Ground",
+            "assetId": "dev_ground",
+            "uniqueInstanceId": 0,
+            "tilePosition": {
+                "x": 1,
+                "y": -6,
+                "z": 0
+            },
+            "worldPosition": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "assetData": []
+        },
+        {
+            "layer": 0,
+            "layerID": "L1 Ground",
+            "assetId": "dev_ground",
+            "uniqueInstanceId": 0,
+            "tilePosition": {
+                "x": 1,
+                "y": -5,
+                "z": 0
+            },
+            "worldPosition": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "assetData": []
+        },
+        {
+            "layer": 0,
+            "layerID": "L1 Ground",
+            "assetId": "dev_ground",
+            "uniqueInstanceId": 0,
+            "tilePosition": {
+                "x": 1,
+                "y": -4,
+                "z": 0
+            },
+            "worldPosition": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "assetData": []
+        },
+        {
+            "layer": 0,
+            "layerID": "L1 Ground",
+            "assetId": "dev_ground",
+            "uniqueInstanceId": 0,
+            "tilePosition": {
+                "x": 1,
+                "y": -3,
+                "z": 0
+            },
+            "worldPosition": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "assetData": []
+        },
+        {
+            "layer": 0,
+            "layerID": "L1 Ground",
+            "assetId": "dev_ground",
+            "uniqueInstanceId": 0,
+            "tilePosition": {
+                "x": 1,
+                "y": -2,
+                "z": 0
+            },
+            "worldPosition": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "assetData": []
+        },
+        {
+            "layer": 0,
+            "layerID": "L1 Ground",
+            "assetId": "dev_ground",
+            "uniqueInstanceId": 0,
+            "tilePosition": {
+                "x": 1,
+                "y": -1,
+                "z": 0
+            },
+            "worldPosition": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "assetData": []
+        },
+        {
+            "layer": 0,
+            "layerID": "L1 Ground",
+            "assetId": "dev_ground",
+            "uniqueInstanceId": 0,
+            "tilePosition": {
+                "x": 1,
+                "y": 0,
+                "z": 0
+            },
+            "worldPosition": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "assetData": []
+        },
+        {
+            "layer": 0,
+            "layerID": "L1 Ground",
+            "assetId": "dev_ground",
+            "uniqueInstanceId": 0,
+            "tilePosition": {
+                "x": 1,
+                "y": 1,
+                "z": 0
+            },
+            "worldPosition": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "assetData": []
+        },
+        {
+            "layer": 0,
+            "layerID": "L1 Ground",
+            "assetId": "dev_ground",
+            "uniqueInstanceId": 0,
+            "tilePosition": {
+                "x": 1,
+                "y": 2,
+                "z": 0
+            },
+            "worldPosition": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "assetData": []
+        },
+        {
+            "layer": 0,
+            "layerID": "L1 Ground",
+            "assetId": "dev_ground",
+            "uniqueInstanceId": 0,
+            "tilePosition": {
+                "x": 1,
+                "y": 3,
+                "z": 0
+            },
+            "worldPosition": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "assetData": []
+        },
+        {
+            "layer": 0,
+            "layerID": "L1 Ground",
+            "assetId": "dev_ground",
+            "uniqueInstanceId": 0,
+            "tilePosition": {
+                "x": 2,
+                "y": -6,
+                "z": 0
+            },
+            "worldPosition": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "assetData": []
+        },
+        {
+            "layer": 0,
+            "layerID": "L1 Ground",
+            "assetId": "dev_ground",
+            "uniqueInstanceId": 0,
+            "tilePosition": {
+                "x": 2,
+                "y": -5,
+                "z": 0
+            },
+            "worldPosition": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "assetData": []
+        },
+        {
+            "layer": 0,
+            "layerID": "L1 Ground",
+            "assetId": "dev_ground",
+            "uniqueInstanceId": 0,
+            "tilePosition": {
+                "x": 2,
+                "y": -4,
+                "z": 0
+            },
+            "worldPosition": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "assetData": []
+        },
+        {
+            "layer": 0,
+            "layerID": "L1 Ground",
+            "assetId": "dev_ground",
+            "uniqueInstanceId": 0,
+            "tilePosition": {
+                "x": 2,
+                "y": -3,
+                "z": 0
+            },
+            "worldPosition": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "assetData": []
+        },
+        {
+            "layer": 0,
+            "layerID": "L1 Ground",
+            "assetId": "dev_ground",
+            "uniqueInstanceId": 0,
+            "tilePosition": {
+                "x": 2,
+                "y": -2,
+                "z": 0
+            },
+            "worldPosition": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "assetData": []
+        },
+        {
+            "layer": 0,
+            "layerID": "L1 Ground",
+            "assetId": "dev_ground",
+            "uniqueInstanceId": 0,
+            "tilePosition": {
+                "x": 2,
+                "y": -1,
+                "z": 0
+            },
+            "worldPosition": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "assetData": []
+        },
+        {
+            "layer": 0,
+            "layerID": "L1 Ground",
+            "assetId": "dev_ground",
+            "uniqueInstanceId": 0,
+            "tilePosition": {
+                "x": 2,
+                "y": 0,
+                "z": 0
+            },
+            "worldPosition": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "assetData": []
+        },
+        {
+            "layer": 0,
+            "layerID": "L1 Ground",
+            "assetId": "dev_ground",
+            "uniqueInstanceId": 0,
+            "tilePosition": {
+                "x": 2,
+                "y": 1,
+                "z": 0
+            },
+            "worldPosition": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "assetData": []
+        },
+        {
+            "layer": 0,
+            "layerID": "L1 Ground",
+            "assetId": "dev_ground",
+            "uniqueInstanceId": 0,
+            "tilePosition": {
+                "x": 2,
+                "y": 2,
+                "z": 0
+            },
+            "worldPosition": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "assetData": []
+        },
+        {
+            "layer": 0,
+            "layerID": "L1 Ground",
+            "assetId": "dev_ground",
+            "uniqueInstanceId": 0,
+            "tilePosition": {
+                "x": 2,
+                "y": 3,
+                "z": 0
+            },
+            "worldPosition": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "assetData": []
+        },
+        {
+            "layer": 0,
+            "layerID": "L1 Ground",
+            "assetId": "dev_ground",
+            "uniqueInstanceId": 0,
+            "tilePosition": {
+                "x": 3,
+                "y": -6,
+                "z": 0
+            },
+            "worldPosition": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "assetData": []
+        },
+        {
+            "layer": 0,
+            "layerID": "L1 Ground",
+            "assetId": "dev_ground",
+            "uniqueInstanceId": 0,
+            "tilePosition": {
+                "x": 3,
+                "y": -5,
+                "z": 0
+            },
+            "worldPosition": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "assetData": []
+        },
+        {
+            "layer": 0,
+            "layerID": "L1 Ground",
+            "assetId": "dev_ground",
+            "uniqueInstanceId": 0,
+            "tilePosition": {
+                "x": 3,
+                "y": -4,
+                "z": 0
+            },
+            "worldPosition": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "assetData": []
+        },
+        {
+            "layer": 0,
+            "layerID": "L1 Ground",
+            "assetId": "dev_ground",
+            "uniqueInstanceId": 0,
+            "tilePosition": {
+                "x": 3,
+                "y": -3,
+                "z": 0
+            },
+            "worldPosition": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "assetData": []
+        },
+        {
+            "layer": 0,
+            "layerID": "L1 Ground",
+            "assetId": "dev_ground",
+            "uniqueInstanceId": 0,
+            "tilePosition": {
+                "x": 3,
+                "y": -2,
+                "z": 0
+            },
+            "worldPosition": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "assetData": []
+        },
+        {
+            "layer": 0,
+            "layerID": "L1 Ground",
+            "assetId": "dev_ground",
+            "uniqueInstanceId": 0,
+            "tilePosition": {
+                "x": 3,
+                "y": -1,
+                "z": 0
+            },
+            "worldPosition": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "assetData": []
+        },
+        {
+            "layer": 0,
+            "layerID": "L1 Ground",
+            "assetId": "dev_ground",
+            "uniqueInstanceId": 0,
+            "tilePosition": {
+                "x": 3,
+                "y": 0,
+                "z": 0
+            },
+            "worldPosition": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "assetData": []
+        },
+        {
+            "layer": 0,
+            "layerID": "L1 Ground",
+            "assetId": "dev_ground",
+            "uniqueInstanceId": 0,
+            "tilePosition": {
+                "x": 3,
+                "y": 1,
+                "z": 0
+            },
+            "worldPosition": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "assetData": []
+        },
+        {
+            "layer": 0,
+            "layerID": "L1 Ground",
+            "assetId": "dev_ground",
+            "uniqueInstanceId": 0,
+            "tilePosition": {
+                "x": 3,
+                "y": 2,
+                "z": 0
+            },
+            "worldPosition": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "assetData": []
+        },
+        {
+            "layer": 0,
+            "layerID": "L1 Ground",
+            "assetId": "dev_ground",
+            "uniqueInstanceId": 0,
+            "tilePosition": {
+                "x": 3,
+                "y": 3,
+                "z": 0
+            },
+            "worldPosition": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "assetData": []
+        },
+        {
+            "layer": 0,
+            "layerID": "L1 Ground",
+            "assetId": "dev_ground",
+            "uniqueInstanceId": 0,
+            "tilePosition": {
+                "x": 4,
+                "y": -6,
+                "z": 0
+            },
+            "worldPosition": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "assetData": []
+        },
+        {
+            "layer": 0,
+            "layerID": "L1 Ground",
+            "assetId": "dev_ground",
+            "uniqueInstanceId": 0,
+            "tilePosition": {
+                "x": 4,
+                "y": -5,
+                "z": 0
+            },
+            "worldPosition": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "assetData": []
+        },
+        {
+            "layer": 0,
+            "layerID": "L1 Ground",
+            "assetId": "dev_ground",
+            "uniqueInstanceId": 0,
+            "tilePosition": {
+                "x": 4,
+                "y": -4,
+                "z": 0
+            },
+            "worldPosition": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "assetData": []
+        },
+        {
+            "layer": 0,
+            "layerID": "L1 Ground",
+            "assetId": "dev_ground",
+            "uniqueInstanceId": 0,
+            "tilePosition": {
+                "x": 4,
+                "y": -3,
+                "z": 0
+            },
+            "worldPosition": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "assetData": []
+        },
+        {
+            "layer": 0,
+            "layerID": "L1 Ground",
+            "assetId": "dev_ground",
+            "uniqueInstanceId": 0,
+            "tilePosition": {
+                "x": 4,
+                "y": -2,
+                "z": 0
+            },
+            "worldPosition": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "assetData": []
+        },
+        {
+            "layer": 0,
+            "layerID": "L1 Ground",
+            "assetId": "dev_ground",
+            "uniqueInstanceId": 0,
+            "tilePosition": {
+                "x": 4,
+                "y": -1,
+                "z": 0
+            },
+            "worldPosition": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "assetData": []
+        },
+        {
+            "layer": 0,
+            "layerID": "L1 Ground",
+            "assetId": "dev_ground",
+            "uniqueInstanceId": 0,
+            "tilePosition": {
+                "x": 4,
+                "y": 0,
+                "z": 0
+            },
+            "worldPosition": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "assetData": []
+        },
+        {
+            "layer": 0,
+            "layerID": "L1 Ground",
+            "assetId": "dev_ground",
+            "uniqueInstanceId": 0,
+            "tilePosition": {
+                "x": 4,
+                "y": 1,
+                "z": 0
+            },
+            "worldPosition": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "assetData": []
+        },
+        {
+            "layer": 0,
+            "layerID": "L1 Ground",
+            "assetId": "dev_ground",
+            "uniqueInstanceId": 0,
+            "tilePosition": {
+                "x": 4,
+                "y": 2,
+                "z": 0
+            },
+            "worldPosition": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "assetData": []
+        },
+        {
+            "layer": 0,
+            "layerID": "L1 Ground",
+            "assetId": "dev_ground",
+            "uniqueInstanceId": 0,
+            "tilePosition": {
+                "x": 4,
+                "y": 3,
+                "z": 0
+            },
+            "worldPosition": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "assetData": []
+        },
+        {
+            "layer": 0,
+            "layerID": "L1 Ground",
+            "assetId": "dev_ground",
+            "uniqueInstanceId": 0,
+            "tilePosition": {
+                "x": 5,
+                "y": -6,
+                "z": 0
+            },
+            "worldPosition": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "assetData": []
+        },
+        {
+            "layer": 0,
+            "layerID": "L1 Ground",
+            "assetId": "dev_ground",
+            "uniqueInstanceId": 0,
+            "tilePosition": {
+                "x": 5,
+                "y": -5,
+                "z": 0
+            },
+            "worldPosition": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "assetData": []
+        },
+        {
+            "layer": 0,
+            "layerID": "L1 Ground",
+            "assetId": "dev_ground",
+            "uniqueInstanceId": 0,
+            "tilePosition": {
+                "x": 5,
+                "y": -4,
+                "z": 0
+            },
+            "worldPosition": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "assetData": []
+        },
+        {
+            "layer": 0,
+            "layerID": "L1 Ground",
+            "assetId": "dev_ground",
+            "uniqueInstanceId": 0,
+            "tilePosition": {
+                "x": 5,
+                "y": -3,
+                "z": 0
+            },
+            "worldPosition": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "assetData": []
+        },
+        {
+            "layer": 0,
+            "layerID": "L1 Ground",
+            "assetId": "dev_ground",
+            "uniqueInstanceId": 0,
+            "tilePosition": {
+                "x": 5,
+                "y": -2,
+                "z": 0
+            },
+            "worldPosition": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "assetData": []
+        },
+        {
+            "layer": 0,
+            "layerID": "L1 Ground",
+            "assetId": "dev_ground",
+            "uniqueInstanceId": 0,
+            "tilePosition": {
+                "x": 5,
+                "y": -1,
+                "z": 0
+            },
+            "worldPosition": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "assetData": []
+        },
+        {
+            "layer": 0,
+            "layerID": "L1 Ground",
+            "assetId": "dev_ground",
+            "uniqueInstanceId": 0,
+            "tilePosition": {
+                "x": 5,
+                "y": 0,
+                "z": 0
+            },
+            "worldPosition": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "assetData": []
+        },
+        {
+            "layer": 0,
+            "layerID": "L1 Ground",
+            "assetId": "dev_ground",
+            "uniqueInstanceId": 0,
+            "tilePosition": {
+                "x": 5,
+                "y": 1,
+                "z": 0
+            },
+            "worldPosition": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "assetData": []
+        },
+        {
+            "layer": 0,
+            "layerID": "L1 Ground",
+            "assetId": "dev_ground",
+            "uniqueInstanceId": 0,
+            "tilePosition": {
+                "x": 5,
+                "y": 2,
+                "z": 0
+            },
+            "worldPosition": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "assetData": []
+        },
+        {
+            "layer": 0,
+            "layerID": "L1 Ground",
+            "assetId": "dev_ground",
+            "uniqueInstanceId": 0,
+            "tilePosition": {
+                "x": 5,
+                "y": 3,
+                "z": 0
+            },
+            "worldPosition": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "assetData": []
+        },
+        {
+            "layer": 0,
+            "layerID": "L1 Ground",
+            "assetId": "dev_ground",
+            "uniqueInstanceId": 0,
+            "tilePosition": {
+                "x": 6,
+                "y": -6,
+                "z": 0
+            },
+            "worldPosition": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "assetData": []
+        },
+        {
+            "layer": 0,
+            "layerID": "L1 Ground",
+            "assetId": "dev_ground",
+            "uniqueInstanceId": 0,
+            "tilePosition": {
+                "x": 6,
+                "y": -5,
+                "z": 0
+            },
+            "worldPosition": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "assetData": []
+        },
+        {
+            "layer": 0,
+            "layerID": "L1 Ground",
+            "assetId": "dev_ground",
+            "uniqueInstanceId": 0,
+            "tilePosition": {
+                "x": 6,
+                "y": -4,
+                "z": 0
+            },
+            "worldPosition": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "assetData": []
+        },
+        {
+            "layer": 0,
+            "layerID": "L1 Ground",
+            "assetId": "dev_ground",
+            "uniqueInstanceId": 0,
+            "tilePosition": {
+                "x": 6,
+                "y": -3,
+                "z": 0
+            },
+            "worldPosition": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "assetData": []
+        },
+        {
+            "layer": 0,
+            "layerID": "L1 Ground",
+            "assetId": "dev_ground",
+            "uniqueInstanceId": 0,
+            "tilePosition": {
+                "x": 6,
+                "y": -2,
+                "z": 0
+            },
+            "worldPosition": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "assetData": []
+        },
+        {
+            "layer": 0,
+            "layerID": "L1 Ground",
+            "assetId": "dev_ground",
+            "uniqueInstanceId": 0,
+            "tilePosition": {
+                "x": 6,
+                "y": -1,
+                "z": 0
+            },
+            "worldPosition": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "assetData": []
+        },
+        {
+            "layer": 0,
+            "layerID": "L1 Ground",
+            "assetId": "dev_ground",
+            "uniqueInstanceId": 0,
+            "tilePosition": {
+                "x": 6,
+                "y": 0,
+                "z": 0
+            },
+            "worldPosition": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "assetData": []
+        },
+        {
+            "layer": 0,
+            "layerID": "L1 Ground",
+            "assetId": "dev_ground",
+            "uniqueInstanceId": 0,
+            "tilePosition": {
+                "x": 6,
+                "y": 1,
+                "z": 0
+            },
+            "worldPosition": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "assetData": []
+        },
+        {
+            "layer": 0,
+            "layerID": "L1 Ground",
+            "assetId": "dev_ground",
+            "uniqueInstanceId": 0,
+            "tilePosition": {
+                "x": 6,
+                "y": 2,
+                "z": 0
+            },
+            "worldPosition": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "assetData": []
+        },
+        {
+            "layer": 0,
+            "layerID": "L1 Ground",
+            "assetId": "dev_ground",
+            "uniqueInstanceId": 0,
+            "tilePosition": {
+                "x": 6,
+                "y": 3,
+                "z": 0
+            },
+            "worldPosition": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "assetData": []
+        },
+        {
+            "layer": 2,
+            "layerID": "L1 Wall 1",
+            "assetId": "dev_wall_bottom",
+            "uniqueInstanceId": 0,
+            "tilePosition": {
+                "x": -7,
+                "y": 4,
+                "z": 0
+            },
+            "worldPosition": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "assetData": []
+        },
+        {
+            "layer": 2,
+            "layerID": "L1 Wall 1",
+            "assetId": "dev_wall_top",
+            "uniqueInstanceId": 0,
+            "tilePosition": {
+                "x": -7,
+                "y": 5,
+                "z": 0
+            },
+            "worldPosition": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "assetData": []
+        },
+        {
+            "layer": 2,
+            "layerID": "L1 Wall 1",
+            "assetId": "dev_wall_bottom",
+            "uniqueInstanceId": 0,
+            "tilePosition": {
+                "x": -6,
+                "y": 4,
+                "z": 0
+            },
+            "worldPosition": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "assetData": []
+        },
+        {
+            "layer": 2,
+            "layerID": "L1 Wall 1",
+            "assetId": "dev_wall_top",
+            "uniqueInstanceId": 0,
+            "tilePosition": {
+                "x": -6,
+                "y": 5,
+                "z": 0
+            },
+            "worldPosition": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "assetData": []
+        },
+        {
+            "layer": 2,
+            "layerID": "L1 Wall 1",
+            "assetId": "dev_wall_bottom",
+            "uniqueInstanceId": 0,
+            "tilePosition": {
+                "x": -5,
+                "y": 4,
+                "z": 0
+            },
+            "worldPosition": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "assetData": []
+        },
+        {
+            "layer": 2,
+            "layerID": "L1 Wall 1",
+            "assetId": "dev_wall_top",
+            "uniqueInstanceId": 0,
+            "tilePosition": {
+                "x": -5,
+                "y": 5,
+                "z": 0
+            },
+            "worldPosition": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "assetData": []
+        },
+        {
+            "layer": 2,
+            "layerID": "L1 Wall 1",
+            "assetId": "dev_wall_bottom",
+            "uniqueInstanceId": 0,
+            "tilePosition": {
+                "x": -4,
+                "y": 4,
+                "z": 0
+            },
+            "worldPosition": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "assetData": []
+        },
+        {
+            "layer": 2,
+            "layerID": "L1 Wall 1",
+            "assetId": "dev_wall_top",
+            "uniqueInstanceId": 0,
+            "tilePosition": {
+                "x": -4,
+                "y": 5,
+                "z": 0
+            },
+            "worldPosition": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "assetData": []
+        },
+        {
+            "layer": 2,
+            "layerID": "L1 Wall 1",
+            "assetId": "dev_wall_bottom",
+            "uniqueInstanceId": 0,
+            "tilePosition": {
+                "x": -3,
+                "y": 4,
+                "z": 0
+            },
+            "worldPosition": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "assetData": []
+        },
+        {
+            "layer": 2,
+            "layerID": "L1 Wall 1",
+            "assetId": "dev_wall_top",
+            "uniqueInstanceId": 0,
+            "tilePosition": {
+                "x": -3,
+                "y": 5,
+                "z": 0
+            },
+            "worldPosition": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "assetData": []
+        },
+        {
+            "layer": 2,
+            "layerID": "L1 Wall 1",
+            "assetId": "dev_wall_bottom",
+            "uniqueInstanceId": 0,
+            "tilePosition": {
+                "x": -2,
+                "y": 4,
+                "z": 0
+            },
+            "worldPosition": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "assetData": []
+        },
+        {
+            "layer": 2,
+            "layerID": "L1 Wall 1",
+            "assetId": "dev_wall_top",
+            "uniqueInstanceId": 0,
+            "tilePosition": {
+                "x": -2,
+                "y": 5,
+                "z": 0
+            },
+            "worldPosition": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "assetData": []
+        },
+        {
+            "layer": 2,
+            "layerID": "L1 Wall 1",
+            "assetId": "dev_wall_bottom",
+            "uniqueInstanceId": 0,
+            "tilePosition": {
+                "x": -1,
+                "y": 4,
+                "z": 0
+            },
+            "worldPosition": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "assetData": []
+        },
+        {
+            "layer": 2,
+            "layerID": "L1 Wall 1",
+            "assetId": "dev_wall_top",
+            "uniqueInstanceId": 0,
+            "tilePosition": {
+                "x": -1,
+                "y": 5,
+                "z": 0
+            },
+            "worldPosition": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "assetData": []
+        },
+        {
+            "layer": 2,
+            "layerID": "L1 Wall 1",
+            "assetId": "dev_wall_bottom",
+            "uniqueInstanceId": 0,
+            "tilePosition": {
+                "x": 0,
+                "y": 4,
+                "z": 0
+            },
+            "worldPosition": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "assetData": []
+        },
+        {
+            "layer": 2,
+            "layerID": "L1 Wall 1",
+            "assetId": "dev_wall_top",
+            "uniqueInstanceId": 0,
+            "tilePosition": {
+                "x": 0,
+                "y": 5,
+                "z": 0
+            },
+            "worldPosition": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "assetData": []
+        },
+        {
+            "layer": 2,
+            "layerID": "L1 Wall 1",
+            "assetId": "dev_wall_bottom",
+            "uniqueInstanceId": 0,
+            "tilePosition": {
+                "x": 1,
+                "y": 4,
+                "z": 0
+            },
+            "worldPosition": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "assetData": []
+        },
+        {
+            "layer": 2,
+            "layerID": "L1 Wall 1",
+            "assetId": "dev_wall_top",
+            "uniqueInstanceId": 0,
+            "tilePosition": {
+                "x": 1,
+                "y": 5,
+                "z": 0
+            },
+            "worldPosition": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "assetData": []
+        },
+        {
+            "layer": 2,
+            "layerID": "L1 Wall 1",
+            "assetId": "dev_wall_bottom",
+            "uniqueInstanceId": 0,
+            "tilePosition": {
+                "x": 2,
+                "y": 4,
+                "z": 0
+            },
+            "worldPosition": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "assetData": []
+        },
+        {
+            "layer": 2,
+            "layerID": "L1 Wall 1",
+            "assetId": "dev_wall_top",
+            "uniqueInstanceId": 0,
+            "tilePosition": {
+                "x": 2,
+                "y": 5,
+                "z": 0
+            },
+            "worldPosition": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "assetData": []
+        },
+        {
+            "layer": 2,
+            "layerID": "L1 Wall 1",
+            "assetId": "dev_wall_bottom",
+            "uniqueInstanceId": 0,
+            "tilePosition": {
+                "x": 3,
+                "y": 4,
+                "z": 0
+            },
+            "worldPosition": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "assetData": []
+        },
+        {
+            "layer": 2,
+            "layerID": "L1 Wall 1",
+            "assetId": "dev_wall_top",
+            "uniqueInstanceId": 0,
+            "tilePosition": {
+                "x": 3,
+                "y": 5,
+                "z": 0
+            },
+            "worldPosition": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "assetData": []
+        },
+        {
+            "layer": 2,
+            "layerID": "L1 Wall 1",
+            "assetId": "dev_wall_bottom",
+            "uniqueInstanceId": 0,
+            "tilePosition": {
+                "x": 4,
+                "y": 4,
+                "z": 0
+            },
+            "worldPosition": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "assetData": []
+        },
+        {
+            "layer": 2,
+            "layerID": "L1 Wall 1",
+            "assetId": "dev_wall_top",
+            "uniqueInstanceId": 0,
+            "tilePosition": {
+                "x": 4,
+                "y": 5,
+                "z": 0
+            },
+            "worldPosition": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "assetData": []
+        },
+        {
+            "layer": 2,
+            "layerID": "L1 Wall 1",
+            "assetId": "dev_wall_bottom",
+            "uniqueInstanceId": 0,
+            "tilePosition": {
+                "x": 5,
+                "y": 4,
+                "z": 0
+            },
+            "worldPosition": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "assetData": []
+        },
+        {
+            "layer": 2,
+            "layerID": "L1 Wall 1",
+            "assetId": "dev_wall_top",
+            "uniqueInstanceId": 0,
+            "tilePosition": {
+                "x": 5,
+                "y": 5,
+                "z": 0
+            },
+            "worldPosition": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "assetData": []
+        },
+        {
+            "layer": 2,
+            "layerID": "L1 Wall 1",
+            "assetId": "dev_wall_bottom",
+            "uniqueInstanceId": 0,
+            "tilePosition": {
+                "x": 6,
+                "y": 4,
+                "z": 0
+            },
+            "worldPosition": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "assetData": []
+        },
+        {
+            "layer": 2,
+            "layerID": "L1 Wall 1",
+            "assetId": "dev_wall_top",
+            "uniqueInstanceId": 0,
+            "tilePosition": {
+                "x": 6,
+                "y": 5,
+                "z": 0
+            },
+            "worldPosition": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "assetData": []
+        },
+        {
+            "layer": 8,
+            "layerID": "L1 Collision",
+            "assetId": "collision_middle_center",
+            "uniqueInstanceId": 0,
+            "tilePosition": {
+                "x": -8,
+                "y": -7,
+                "z": 0
+            },
+            "worldPosition": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "assetData": []
+        },
+        {
+            "layer": 8,
+            "layerID": "L1 Collision",
+            "assetId": "collision_middle_center",
+            "uniqueInstanceId": 0,
+            "tilePosition": {
+                "x": -8,
+                "y": -6,
+                "z": 0
+            },
+            "worldPosition": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "assetData": []
+        },
+        {
+            "layer": 8,
+            "layerID": "L1 Collision",
+            "assetId": "collision_middle_center",
+            "uniqueInstanceId": 0,
+            "tilePosition": {
+                "x": -8,
+                "y": -5,
+                "z": 0
+            },
+            "worldPosition": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "assetData": []
+        },
+        {
+            "layer": 8,
+            "layerID": "L1 Collision",
+            "assetId": "collision_middle_center",
+            "uniqueInstanceId": 0,
+            "tilePosition": {
+                "x": -8,
+                "y": -4,
+                "z": 0
+            },
+            "worldPosition": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "assetData": []
+        },
+        {
+            "layer": 8,
+            "layerID": "L1 Collision",
+            "assetId": "collision_middle_center",
+            "uniqueInstanceId": 0,
+            "tilePosition": {
+                "x": -8,
+                "y": -3,
+                "z": 0
+            },
+            "worldPosition": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "assetData": []
+        },
+        {
+            "layer": 8,
+            "layerID": "L1 Collision",
+            "assetId": "collision_middle_center",
+            "uniqueInstanceId": 0,
+            "tilePosition": {
+                "x": -8,
+                "y": -2,
+                "z": 0
+            },
+            "worldPosition": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "assetData": []
+        },
+        {
+            "layer": 8,
+            "layerID": "L1 Collision",
+            "assetId": "collision_middle_center",
+            "uniqueInstanceId": 0,
+            "tilePosition": {
+                "x": -8,
+                "y": -1,
+                "z": 0
+            },
+            "worldPosition": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "assetData": []
+        },
+        {
+            "layer": 8,
+            "layerID": "L1 Collision",
+            "assetId": "collision_middle_center",
+            "uniqueInstanceId": 0,
+            "tilePosition": {
+                "x": -8,
+                "y": 0,
+                "z": 0
+            },
+            "worldPosition": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "assetData": []
+        },
+        {
+            "layer": 8,
+            "layerID": "L1 Collision",
+            "assetId": "collision_middle_center",
+            "uniqueInstanceId": 0,
+            "tilePosition": {
+                "x": -8,
+                "y": 1,
+                "z": 0
+            },
+            "worldPosition": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "assetData": []
+        },
+        {
+            "layer": 8,
+            "layerID": "L1 Collision",
+            "assetId": "collision_middle_center",
+            "uniqueInstanceId": 0,
+            "tilePosition": {
+                "x": -8,
+                "y": 2,
+                "z": 0
+            },
+            "worldPosition": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "assetData": []
+        },
+        {
+            "layer": 8,
+            "layerID": "L1 Collision",
+            "assetId": "collision_middle_center",
+            "uniqueInstanceId": 0,
+            "tilePosition": {
+                "x": -8,
+                "y": 3,
+                "z": 0
+            },
+            "worldPosition": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "assetData": []
+        },
+        {
+            "layer": 8,
+            "layerID": "L1 Collision",
+            "assetId": "collision_middle_center",
+            "uniqueInstanceId": 0,
+            "tilePosition": {
+                "x": -8,
+                "y": 4,
+                "z": 0
+            },
+            "worldPosition": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "assetData": []
+        },
+        {
+            "layer": 8,
+            "layerID": "L1 Collision",
+            "assetId": "collision_middle_center",
+            "uniqueInstanceId": 0,
+            "tilePosition": {
+                "x": -7,
+                "y": -7,
+                "z": 0
+            },
+            "worldPosition": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "assetData": []
+        },
+        {
+            "layer": 8,
+            "layerID": "L1 Collision",
+            "assetId": "collision_middle_center",
+            "uniqueInstanceId": 0,
+            "tilePosition": {
+                "x": -7,
+                "y": 4,
+                "z": 0
+            },
+            "worldPosition": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "assetData": []
+        },
+        {
+            "layer": 8,
+            "layerID": "L1 Collision",
+            "assetId": "collision_middle_center",
+            "uniqueInstanceId": 0,
+            "tilePosition": {
+                "x": -6,
+                "y": -7,
+                "z": 0
+            },
+            "worldPosition": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "assetData": []
+        },
+        {
+            "layer": 8,
+            "layerID": "L1 Collision",
+            "assetId": "collision_middle_center",
+            "uniqueInstanceId": 0,
+            "tilePosition": {
+                "x": -6,
+                "y": 4,
+                "z": 0
+            },
+            "worldPosition": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "assetData": []
+        },
+        {
+            "layer": 8,
+            "layerID": "L1 Collision",
+            "assetId": "collision_middle_center",
+            "uniqueInstanceId": 0,
+            "tilePosition": {
+                "x": -5,
+                "y": -7,
+                "z": 0
+            },
+            "worldPosition": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "assetData": []
+        },
+        {
+            "layer": 8,
+            "layerID": "L1 Collision",
+            "assetId": "collision_middle_center",
+            "uniqueInstanceId": 0,
+            "tilePosition": {
+                "x": -5,
+                "y": 4,
+                "z": 0
+            },
+            "worldPosition": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "assetData": []
+        },
+        {
+            "layer": 8,
+            "layerID": "L1 Collision",
+            "assetId": "collision_middle_center",
+            "uniqueInstanceId": 0,
+            "tilePosition": {
+                "x": -4,
+                "y": -7,
+                "z": 0
+            },
+            "worldPosition": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "assetData": []
+        },
+        {
+            "layer": 8,
+            "layerID": "L1 Collision",
+            "assetId": "collision_middle_center",
+            "uniqueInstanceId": 0,
+            "tilePosition": {
+                "x": -4,
+                "y": 4,
+                "z": 0
+            },
+            "worldPosition": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "assetData": []
+        },
+        {
+            "layer": 8,
+            "layerID": "L1 Collision",
+            "assetId": "collision_middle_center",
+            "uniqueInstanceId": 0,
+            "tilePosition": {
+                "x": -3,
+                "y": -7,
+                "z": 0
+            },
+            "worldPosition": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "assetData": []
+        },
+        {
+            "layer": 8,
+            "layerID": "L1 Collision",
+            "assetId": "collision_middle_center",
+            "uniqueInstanceId": 0,
+            "tilePosition": {
+                "x": -3,
+                "y": 4,
+                "z": 0
+            },
+            "worldPosition": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "assetData": []
+        },
+        {
+            "layer": 8,
+            "layerID": "L1 Collision",
+            "assetId": "collision_middle_center",
+            "uniqueInstanceId": 0,
+            "tilePosition": {
+                "x": -2,
+                "y": -7,
+                "z": 0
+            },
+            "worldPosition": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "assetData": []
+        },
+        {
+            "layer": 8,
+            "layerID": "L1 Collision",
+            "assetId": "collision_middle_center",
+            "uniqueInstanceId": 0,
+            "tilePosition": {
+                "x": -2,
+                "y": 4,
+                "z": 0
+            },
+            "worldPosition": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "assetData": []
+        },
+        {
+            "layer": 8,
+            "layerID": "L1 Collision",
+            "assetId": "collision_middle_center",
+            "uniqueInstanceId": 0,
+            "tilePosition": {
+                "x": -1,
+                "y": -7,
+                "z": 0
+            },
+            "worldPosition": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "assetData": []
+        },
+        {
+            "layer": 8,
+            "layerID": "L1 Collision",
+            "assetId": "collision_middle_center",
+            "uniqueInstanceId": 0,
+            "tilePosition": {
+                "x": -1,
+                "y": 4,
+                "z": 0
+            },
+            "worldPosition": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "assetData": []
+        },
+        {
+            "layer": 8,
+            "layerID": "L1 Collision",
+            "assetId": "collision_middle_center",
+            "uniqueInstanceId": 0,
+            "tilePosition": {
+                "x": 0,
+                "y": -7,
+                "z": 0
+            },
+            "worldPosition": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "assetData": []
+        },
+        {
+            "layer": 8,
+            "layerID": "L1 Collision",
+            "assetId": "collision_middle_center",
+            "uniqueInstanceId": 0,
+            "tilePosition": {
+                "x": 0,
+                "y": 4,
+                "z": 0
+            },
+            "worldPosition": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "assetData": []
+        },
+        {
+            "layer": 8,
+            "layerID": "L1 Collision",
+            "assetId": "collision_middle_center",
+            "uniqueInstanceId": 0,
+            "tilePosition": {
+                "x": 1,
+                "y": -7,
+                "z": 0
+            },
+            "worldPosition": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "assetData": []
+        },
+        {
+            "layer": 8,
+            "layerID": "L1 Collision",
+            "assetId": "collision_middle_center",
+            "uniqueInstanceId": 0,
+            "tilePosition": {
+                "x": 1,
+                "y": 4,
+                "z": 0
+            },
+            "worldPosition": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "assetData": []
+        },
+        {
+            "layer": 8,
+            "layerID": "L1 Collision",
+            "assetId": "collision_middle_center",
+            "uniqueInstanceId": 0,
+            "tilePosition": {
+                "x": 2,
+                "y": -7,
+                "z": 0
+            },
+            "worldPosition": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "assetData": []
+        },
+        {
+            "layer": 8,
+            "layerID": "L1 Collision",
+            "assetId": "collision_middle_center",
+            "uniqueInstanceId": 0,
+            "tilePosition": {
+                "x": 2,
+                "y": 4,
+                "z": 0
+            },
+            "worldPosition": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "assetData": []
+        },
+        {
+            "layer": 8,
+            "layerID": "L1 Collision",
+            "assetId": "collision_middle_center",
+            "uniqueInstanceId": 0,
+            "tilePosition": {
+                "x": 3,
+                "y": -7,
+                "z": 0
+            },
+            "worldPosition": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "assetData": []
+        },
+        {
+            "layer": 8,
+            "layerID": "L1 Collision",
+            "assetId": "collision_middle_center",
+            "uniqueInstanceId": 0,
+            "tilePosition": {
+                "x": 3,
+                "y": 4,
+                "z": 0
+            },
+            "worldPosition": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "assetData": []
+        },
+        {
+            "layer": 8,
+            "layerID": "L1 Collision",
+            "assetId": "collision_middle_center",
+            "uniqueInstanceId": 0,
+            "tilePosition": {
+                "x": 4,
+                "y": -7,
+                "z": 0
+            },
+            "worldPosition": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "assetData": []
+        },
+        {
+            "layer": 8,
+            "layerID": "L1 Collision",
+            "assetId": "collision_middle_center",
+            "uniqueInstanceId": 0,
+            "tilePosition": {
+                "x": 4,
+                "y": 4,
+                "z": 0
+            },
+            "worldPosition": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "assetData": []
+        },
+        {
+            "layer": 8,
+            "layerID": "L1 Collision",
+            "assetId": "collision_middle_center",
+            "uniqueInstanceId": 0,
+            "tilePosition": {
+                "x": 5,
+                "y": -7,
+                "z": 0
+            },
+            "worldPosition": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "assetData": []
+        },
+        {
+            "layer": 8,
+            "layerID": "L1 Collision",
+            "assetId": "collision_middle_center",
+            "uniqueInstanceId": 0,
+            "tilePosition": {
+                "x": 5,
+                "y": 4,
+                "z": 0
+            },
+            "worldPosition": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "assetData": []
+        },
+        {
+            "layer": 8,
+            "layerID": "L1 Collision",
+            "assetId": "collision_middle_center",
+            "uniqueInstanceId": 0,
+            "tilePosition": {
+                "x": 6,
+                "y": -7,
+                "z": 0
+            },
+            "worldPosition": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "assetData": []
+        },
+        {
+            "layer": 8,
+            "layerID": "L1 Collision",
+            "assetId": "collision_middle_center",
+            "uniqueInstanceId": 0,
+            "tilePosition": {
+                "x": 6,
+                "y": 4,
+                "z": 0
+            },
+            "worldPosition": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "assetData": []
+        },
+        {
+            "layer": 8,
+            "layerID": "L1 Collision",
+            "assetId": "collision_middle_center",
+            "uniqueInstanceId": 0,
+            "tilePosition": {
+                "x": 7,
+                "y": -7,
+                "z": 0
+            },
+            "worldPosition": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "assetData": []
+        },
+        {
+            "layer": 8,
+            "layerID": "L1 Collision",
+            "assetId": "collision_middle_center",
+            "uniqueInstanceId": 0,
+            "tilePosition": {
+                "x": 7,
+                "y": -6,
+                "z": 0
+            },
+            "worldPosition": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "assetData": []
+        },
+        {
+            "layer": 8,
+            "layerID": "L1 Collision",
+            "assetId": "collision_middle_center",
+            "uniqueInstanceId": 0,
+            "tilePosition": {
+                "x": 7,
+                "y": -5,
+                "z": 0
+            },
+            "worldPosition": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "assetData": []
+        },
+        {
+            "layer": 8,
+            "layerID": "L1 Collision",
+            "assetId": "collision_middle_center",
+            "uniqueInstanceId": 0,
+            "tilePosition": {
+                "x": 7,
+                "y": -4,
+                "z": 0
+            },
+            "worldPosition": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "assetData": []
+        },
+        {
+            "layer": 8,
+            "layerID": "L1 Collision",
+            "assetId": "collision_middle_center",
+            "uniqueInstanceId": 0,
+            "tilePosition": {
+                "x": 7,
+                "y": -3,
+                "z": 0
+            },
+            "worldPosition": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "assetData": []
+        },
+        {
+            "layer": 8,
+            "layerID": "L1 Collision",
+            "assetId": "collision_middle_center",
+            "uniqueInstanceId": 0,
+            "tilePosition": {
+                "x": 7,
+                "y": -2,
+                "z": 0
+            },
+            "worldPosition": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "assetData": []
+        },
+        {
+            "layer": 8,
+            "layerID": "L1 Collision",
+            "assetId": "collision_middle_center",
+            "uniqueInstanceId": 0,
+            "tilePosition": {
+                "x": 7,
+                "y": -1,
+                "z": 0
+            },
+            "worldPosition": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "assetData": []
+        },
+        {
+            "layer": 8,
+            "layerID": "L1 Collision",
+            "assetId": "collision_middle_center",
+            "uniqueInstanceId": 0,
+            "tilePosition": {
+                "x": 7,
+                "y": 0,
+                "z": 0
+            },
+            "worldPosition": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "assetData": []
+        },
+        {
+            "layer": 8,
+            "layerID": "L1 Collision",
+            "assetId": "collision_middle_center",
+            "uniqueInstanceId": 0,
+            "tilePosition": {
+                "x": 7,
+                "y": 1,
+                "z": 0
+            },
+            "worldPosition": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "assetData": []
+        },
+        {
+            "layer": 8,
+            "layerID": "L1 Collision",
+            "assetId": "collision_middle_center",
+            "uniqueInstanceId": 0,
+            "tilePosition": {
+                "x": 7,
+                "y": 2,
+                "z": 0
+            },
+            "worldPosition": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "assetData": []
+        },
+        {
+            "layer": 8,
+            "layerID": "L1 Collision",
+            "assetId": "collision_middle_center",
+            "uniqueInstanceId": 0,
+            "tilePosition": {
+                "x": 7,
+                "y": 3,
+                "z": 0
+            },
+            "worldPosition": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "assetData": []
+        },
+        {
+            "layer": 8,
+            "layerID": "L1 Collision",
+            "assetId": "collision_middle_center",
+            "uniqueInstanceId": 0,
+            "tilePosition": {
+                "x": 7,
+                "y": 4,
+                "z": 0
+            },
+            "worldPosition": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "assetData": []
+        }
+    ],
+    "assets": [
+        {
+            "layer": 0,
+            "layerID": "",
+            "assetId": "prop_logic_playerstart",
+            "uniqueInstanceId": 0,
+            "tilePosition": {
+                "x": 0,
+                "y": 0,
+                "z": 0
+            },
+            "worldPosition": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "assetData": [
+                {
+                    "name": "playerStartFilter",
+                    "type": "System.String",
+                    "value": ""
+                }
+            ]
+        },
+        {
+            "layer": 0,
+            "layerID": "",
+            "assetId": "prop_light_sun",
+            "uniqueInstanceId": 0,
+            "tilePosition": {
+                "x": 0,
+                "y": 0,
+                "z": 0
+            },
+            "worldPosition": {
+                "x": 0.0,
+                "y": 1.0,
+                "z": 0.0
+            },
+            "assetData": [
+                {
+                    "name": "depthLayer",
+                    "type": "System.Int32",
+                    "value": "0"
+                },
+                {
+                    "name": "scaleX",
+                    "type": "System.Single",
+                    "value": "1"
+                },
+                {
+                    "name": "scaleY",
+                    "type": "System.Single",
+                    "value": "1"
+                },
+                {
+                    "name": "positionOffsetX",
+                    "type": "System.Single",
+                    "value": "0"
+                },
+                {
+                    "name": "positionOffsetY",
+                    "type": "System.Single",
+                    "value": "0"
+                },
+                {
+                    "name": "intensity",
+                    "type": "System.Single",
+                    "value": "1"
+                },
+                {
+                    "name": "range",
+                    "type": "System.Single",
+                    "value": "15"
+                },
+                {
+                    "name": "colorRed",
+                    "type": "System.Single",
+                    "value": "1"
+                },
+                {
+                    "name": "colorGreen",
+                    "type": "System.Single",
+                    "value": "1"
+                },
+                {
+                    "name": "colorBlue",
+                    "type": "System.Single",
+                    "value": "1"
+                }
+            ]
+        }
+    ]
+}
