@@ -3745,29 +3745,6 @@
         {
             "layer": 0,
             "layerID": "",
-            "assetId": "prop_logic_playerstart",
-            "uniqueInstanceId": 0,
-            "tilePosition": {
-                "x": 0,
-                "y": 0,
-                "z": 0
-            },
-            "worldPosition": {
-                "x": 0.0,
-                "y": 0.0,
-                "z": 0.0
-            },
-            "assetData": [
-                {
-                    "name": "playerStartFilter",
-                    "type": "System.String",
-                    "value": ""
-                }
-            ]
-        },
-        {
-            "layer": 0,
-            "layerID": "",
             "assetId": "prop_light_sun",
             "uniqueInstanceId": 0,
             "tilePosition": {
@@ -3830,6 +3807,29 @@
                     "name": "colorBlue",
                     "type": "System.Single",
                     "value": "1"
+                }
+            ]
+        },
+        {
+            "layer": 0,
+            "layerID": "",
+            "assetId": "prop_logic_playerstart",
+            "uniqueInstanceId": 0,
+            "tilePosition": {
+                "x": 0,
+                "y": 0,
+                "z": 0
+            },
+            "worldPosition": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "assetData": [
+                {
+                    "name": "playerStartFilter",
+                    "type": "System.String",
+                    "value": ""
                 }
             ]
         }

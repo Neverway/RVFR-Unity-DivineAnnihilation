@@ -20,7 +20,6 @@ public class PlayerController_TopDown2D : PawnController
     //=-----------------=
     // Private Variables
     //=-----------------=
-    public static float sprintingSpeedMultiplier = 1.25f;
     private static readonly int MoveX = Animator.StringToHash("MoveX");
     private static readonly int MoveY = Animator.StringToHash("MoveY");
     private static readonly int LastX = Animator.StringToHash("LastX");
@@ -61,11 +60,11 @@ public class PlayerController_TopDown2D : PawnController
         // Switch between walk speed and sprint speed
         if (topDown2DActions.Action.IsPressed())
         {
-            _pawn.currentState.movementSpeed = 10;
+            _pawn.currentState.movementSpeed = _pawn.defaultState.movementSpeed*_pawn.defaultState.sprintSpeedMultiplier;
         }
         else
         {
-            _pawn.currentState.movementSpeed = 5; 
+            _pawn.currentState.movementSpeed = _pawn.defaultState.movementSpeed; 
         }
         
         // Cycle Actions

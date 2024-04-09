@@ -25,3 +25,4 @@ MonoBehaviour:
     heal: {fileID: 0}
     death: {fileID: 0}
     alerted: {fileID: 0}
+  sprintSpeedMultiplier: 1.1

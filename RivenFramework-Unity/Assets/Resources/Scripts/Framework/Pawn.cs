@@ -105,6 +105,7 @@ public class Pawn : MonoBehaviour
         currentState.animationController = defaultState.animationController;
         currentState.characterSounds = defaultState.characterSounds;
         // Add project specific variables below this line!
+        currentState.sprintSpeedMultiplier = defaultState.sprintSpeedMultiplier;
     }
     // ------------------------------------------------------------------
 
