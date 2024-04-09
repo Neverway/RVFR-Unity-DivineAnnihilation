@@ -93,7 +93,7 @@ Tilemap:
       m_TileIndex: 47
       m_TileSpriteIndex: 47
       m_TileMatrixIndex: 0
-      m_TileColorIndex: 1
+      m_TileColorIndex: 15
       m_TileObjectToInstantiateIndex: 65535
       dummyAlignment: 0
       m_AllTileFlags: 1073741827
@@ -840,36 +840,36 @@ Tilemap:
   m_TileColorArray:
   - m_RefCount: 38
     m_Data: {r: 1, g: 1, b: 1, a: 1}
-  - m_RefCount: 1
+  - m_RefCount: 0
     m_Data: {r: 0.70602, g: 0.32182917, b: 0.324153, a: 1}
   - m_RefCount: 1
-    m_Data: {r: 0.7382477, g: 0.33039328, b: 0.4096134, a: 1}
+    m_Data: {r: 0.8736551, g: 0.5682489, b: 0.6581865, a: 1}
   - m_RefCount: 1
-    m_Data: {r: 0.9836435, g: 0.48446646, b: 0.61936396, a: 1}
+    m_Data: {r: 0.7377281, g: 0.47005218, b: 0.49850073, a: 1}
   - m_RefCount: 1
-    m_Data: {r: 0.79873556, g: 0.4645544, b: 0.547777, a: 1}
+    m_Data: {r: 0.70056164, g: 0.4687955, b: 0.530761, a: 1}
   - m_RefCount: 1
-    m_Data: {r: 0.8518423, g: 0.56208026, b: 0.6014585, a: 1}
+    m_Data: {r: 0.73991966, g: 0.49533054, b: 0.4960476, a: 1}
   - m_RefCount: 1
-    m_Data: {r: 0.93614936, g: 0.44727793, b: 0.5740098, a: 1}
+    m_Data: {r: 0.7019296, g: 0.40104088, b: 0.4695677, a: 1}
   - m_RefCount: 1
-    m_Data: {r: 0.9681762, g: 0.62969697, b: 0.7312017, a: 1}
+    m_Data: {r: 0.8616499, g: 0.56669384, b: 0.5676728, a: 1}
   - m_RefCount: 1
-    m_Data: {r: 0.87911963, g: 0.5283107, b: 0.6286749, a: 1}
+    m_Data: {r: 0.9633505, g: 0.46331444, b: 0.46697563, a: 1}
   - m_RefCount: 1
-    m_Data: {r: 0.72703296, g: 0.48255953, b: 0.50172615, a: 1}
+    m_Data: {r: 0.9075531, g: 0.4929286, b: 0.5171953, a: 1}
   - m_RefCount: 1
-    m_Data: {r: 0.7165735, g: 0.46701548, b: 0.5432356, a: 1}
+    m_Data: {r: 0.94758815, g: 0.48848087, b: 0.57781094, a: 1}
   - m_RefCount: 1
-    m_Data: {r: 0.9204691, g: 0.52747387, b: 0.5515065, a: 1}
+    m_Data: {r: 0.78513855, g: 0.5485715, b: 0.60569185, a: 1}
   - m_RefCount: 1
-    m_Data: {r: 0.7003414, g: 0.32909206, b: 0.4165798, a: 1}
+    m_Data: {r: 0.9268342, g: 0.57816666, b: 0.66203535, a: 1}
   - m_RefCount: 1
-    m_Data: {r: 0.96615434, g: 0.6121268, b: 0.6162287, a: 1}
+    m_Data: {r: 0.77162033, g: 0.4421825, b: 0.45587808, a: 1}
   - m_RefCount: 1
-    m_Data: {r: 0.75428385, g: 0.4509065, b: 0.5347448, a: 1}
-  - m_RefCount: 0
-    m_Data: {r: 0.8868965, g: 0.49143246, b: 0.518749, a: 1}
+    m_Data: {r: 0.930959, g: 0.5901992, b: 0.6478086, a: 1}
+  - m_RefCount: 1
+    m_Data: {r: 0.9019695, g: 0.5643627, b: 0.64985263, a: 1}
   m_TileObjectToInstantiateArray: []
   m_AnimationFrameRate: 1
   m_Color: {r: 1, g: 1, b: 1, a: 1}

@@ -17,7 +17,7 @@ MonoBehaviour:
   actorName: Ryota D. Fox
   AssociatedGameObject: {fileID: 2448181450499351524, guid: 3e709bc0576460fca92928bc1e3e7744, type: 3}
   health: 100
-  movementSpeed: 5
+  movementSpeed: 3
   team: Passive
   animationController: {fileID: 9100000, guid: 3e75189684fc1a4b3a190287119ceaba, type: 2}
   characterSounds:
@@ -25,4 +25,4 @@ MonoBehaviour:
     heal: {fileID: 0}
     death: {fileID: 0}
     alerted: {fileID: 0}
-  sprintSpeedMultiplier: 1.1
+  sprintSpeedMultiplier: 1.45
