@@ -1,5 +1,9 @@
 fileFormatVersion: 2
+<<<<<<< HEAD
 guid: b2c4149bcf8f2d2958e51ee25cfe184e
+=======
+guid: 509a364f0a55a9400a1f440520528c9a
+>>>>>>> 0aec7ff87a1605f0bcf070615dd290ce93810ab8
 folderAsset: yes
 DefaultImporter:
   externalObjects: {}
