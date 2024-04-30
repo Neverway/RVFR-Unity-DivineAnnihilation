@@ -492,7 +492,39 @@ MonoBehaviour:
     - {fileID: 11400000, guid: 5f994c6be7d1d71a99221ceadf2f6589, type: 2}
     - {fileID: 11400000, guid: 9966daf0c1779905d830c3a54d0b50eb, type: 2}
     - {fileID: 11400000, guid: 7cd5556822faf181181de67a402a862b, type: 2}
-  items: []
+  - name: Autumn
+    spacers: []
+    props:
+    - {fileID: 11400000, guid: 6555060440dd6f451aefd5d1df0dc217, type: 2}
+    - {fileID: 11400000, guid: 87e44af65a55284ccaccaa4a9fad8378, type: 2}
+  - name: Autumn Town
+    spacers: []
+    props:
+    - {fileID: 11400000, guid: e079b6ef63fda5603b052cc5b7d074a3, type: 2}
+    - {fileID: 11400000, guid: 8c69d9ee3ab4c39af9acc11122819b33, type: 2}
+    - {fileID: 11400000, guid: 574a18891e6e416e69d98ac6ddec1647, type: 2}
+    - {fileID: 11400000, guid: 223040bedfe0000cb8277f37443d5c2d, type: 2}
+    - {fileID: 11400000, guid: d053159922a7a9da2829857c5759be00, type: 2}
+    - {fileID: 11400000, guid: 0bba59eaa42ed6745b26e11558dca481, type: 2}
+    - {fileID: 11400000, guid: fe514a76e4cb9fbbdb4ad70499615d17, type: 2}
+    - {fileID: 11400000, guid: 76ec3e35c95b4cb129615b8eed9abb63, type: 2}
+  - name: Autumn Cave
+    spacers: []
+    props:
+    - {fileID: 11400000, guid: ddd595d98ecb693818b3631713b3333e, type: 2}
+    - {fileID: 11400000, guid: 17a06e33b5fa43c3d912f96f222dc392, type: 2}
+  - name: Autumn Ruins
+    spacers: []
+    props: []
+  items:
+  - name: Consumables
+    spacers:
+    - index: 2
+      spacerCount: 7
+    items:
+    - {fileID: 11400000, guid: f066a9379c2267c33ae0669ecca60505, type: 2}
+    - {fileID: 11400000, guid: eb35856aa1e6d1adbbdf307bd8917f5f, type: 2}
+    - {fileID: 11400000, guid: 03627d7e06f4c46848a530b919646370, type: 2}
   characters: []
   sprites: []
   missingTileFallback: {fileID: 0}

@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5e401d3683d3b0abbacef21f3572ef0c, type: 3}
+  m_Name: ConsumableHealthLarge
+  m_EditorClassIdentifier: 
+  id: item_consumable_health_large
+  icon: {fileID: 21300000, guid: 87b6326953dc0f330b5e89440414116d, type: 3}
+  actorName: Large Healing Potion
+  AssociatedGameObject: {fileID: 0}
+  stackCount: 8
+  description: Heals 15 HP
+  isDiscardable: 1
+  category: 0
+  effect: heal
+  amount: 15
