@@ -3745,6 +3745,522 @@
         {
             "layer": 0,
             "layerID": "",
+            "assetId": "prop_autumn_cave_boards1",
+            "uniqueInstanceId": 0,
+            "tilePosition": {
+                "x": 0,
+                "y": 0,
+                "z": 0
+            },
+            "worldPosition": {
+                "x": 5.0,
+                "y": 3.0,
+                "z": 0.0
+            },
+            "assetData": [
+                {
+                    "name": "depthLayer",
+                    "type": "System.Int32",
+                    "value": "0"
+                },
+                {
+                    "name": "scaleX",
+                    "type": "System.Single",
+                    "value": "1"
+                },
+                {
+                    "name": "scaleY",
+                    "type": "System.Single",
+                    "value": "1"
+                },
+                {
+                    "name": "positionOffsetX",
+                    "type": "System.Single",
+                    "value": "0"
+                },
+                {
+                    "name": "positionOffsetY",
+                    "type": "System.Single",
+                    "value": "0"
+                }
+            ]
+        },
+        {
+            "layer": 0,
+            "layerID": "",
+            "assetId": "prop_autumn_cave_boards",
+            "uniqueInstanceId": 0,
+            "tilePosition": {
+                "x": 0,
+                "y": 0,
+                "z": 0
+            },
+            "worldPosition": {
+                "x": 4.0,
+                "y": 3.0,
+                "z": 0.0
+            },
+            "assetData": [
+                {
+                    "name": "depthLayer",
+                    "type": "System.Int32",
+                    "value": "0"
+                },
+                {
+                    "name": "scaleX",
+                    "type": "System.Single",
+                    "value": "1"
+                },
+                {
+                    "name": "scaleY",
+                    "type": "System.Single",
+                    "value": "1"
+                },
+                {
+                    "name": "positionOffsetX",
+                    "type": "System.Single",
+                    "value": "0"
+                },
+                {
+                    "name": "positionOffsetY",
+                    "type": "System.Single",
+                    "value": "0"
+                }
+            ]
+        },
+        {
+            "layer": 0,
+            "layerID": "",
+            "assetId": "prop_autumn_town_sign",
+            "uniqueInstanceId": 0,
+            "tilePosition": {
+                "x": 0,
+                "y": 0,
+                "z": 0
+            },
+            "worldPosition": {
+                "x": 3.0,
+                "y": 3.0,
+                "z": 0.0
+            },
+            "assetData": [
+                {
+                    "name": "depthLayer",
+                    "type": "System.Int32",
+                    "value": "0"
+                },
+                {
+                    "name": "scaleX",
+                    "type": "System.Single",
+                    "value": "1"
+                },
+                {
+                    "name": "scaleY",
+                    "type": "System.Single",
+                    "value": "1"
+                },
+                {
+                    "name": "positionOffsetX",
+                    "type": "System.Single",
+                    "value": "0"
+                },
+                {
+                    "name": "positionOffsetY",
+                    "type": "System.Single",
+                    "value": "0"
+                }
+            ]
+        },
+        {
+            "layer": 0,
+            "layerID": "",
+            "assetId": "prop_autumn_town_shop_magic",
+            "uniqueInstanceId": 0,
+            "tilePosition": {
+                "x": 0,
+                "y": 0,
+                "z": 0
+            },
+            "worldPosition": {
+                "x": 2.0,
+                "y": 3.0,
+                "z": 0.0
+            },
+            "assetData": [
+                {
+                    "name": "depthLayer",
+                    "type": "System.Int32",
+                    "value": "0"
+                },
+                {
+                    "name": "scaleX",
+                    "type": "System.Single",
+                    "value": "1"
+                },
+                {
+                    "name": "scaleY",
+                    "type": "System.Single",
+                    "value": "1"
+                },
+                {
+                    "name": "positionOffsetX",
+                    "type": "System.Single",
+                    "value": "0"
+                },
+                {
+                    "name": "positionOffsetY",
+                    "type": "System.Single",
+                    "value": "0"
+                }
+            ]
+        },
+        {
+            "layer": 0,
+            "layerID": "",
+            "assetId": "prop_autumn_town_shop_library",
+            "uniqueInstanceId": 0,
+            "tilePosition": {
+                "x": 0,
+                "y": 0,
+                "z": 0
+            },
+            "worldPosition": {
+                "x": 1.0,
+                "y": 3.0,
+                "z": 0.0
+            },
+            "assetData": [
+                {
+                    "name": "depthLayer",
+                    "type": "System.Int32",
+                    "value": "0"
+                },
+                {
+                    "name": "scaleX",
+                    "type": "System.Single",
+                    "value": "1"
+                },
+                {
+                    "name": "scaleY",
+                    "type": "System.Single",
+                    "value": "1"
+                },
+                {
+                    "name": "positionOffsetX",
+                    "type": "System.Single",
+                    "value": "0"
+                },
+                {
+                    "name": "positionOffsetY",
+                    "type": "System.Single",
+                    "value": "0"
+                }
+            ]
+        },
+        {
+            "layer": 0,
+            "layerID": "",
+            "assetId": "prop_autumn_town_shop_combat",
+            "uniqueInstanceId": 0,
+            "tilePosition": {
+                "x": 0,
+                "y": 0,
+                "z": 0
+            },
+            "worldPosition": {
+                "x": 0.0,
+                "y": 3.0,
+                "z": 0.0
+            },
+            "assetData": [
+                {
+                    "name": "depthLayer",
+                    "type": "System.Int32",
+                    "value": "0"
+                },
+                {
+                    "name": "scaleX",
+                    "type": "System.Single",
+                    "value": "1"
+                },
+                {
+                    "name": "scaleY",
+                    "type": "System.Single",
+                    "value": "1"
+                },
+                {
+                    "name": "positionOffsetX",
+                    "type": "System.Single",
+                    "value": "0"
+                },
+                {
+                    "name": "positionOffsetY",
+                    "type": "System.Single",
+                    "value": "0"
+                }
+            ]
+        },
+        {
+            "layer": 0,
+            "layerID": "",
+            "assetId": "prop_autumn_town_lamp",
+            "uniqueInstanceId": 0,
+            "tilePosition": {
+                "x": 0,
+                "y": 0,
+                "z": 0
+            },
+            "worldPosition": {
+                "x": -1.0,
+                "y": 3.0,
+                "z": 0.0
+            },
+            "assetData": [
+                {
+                    "name": "depthLayer",
+                    "type": "System.Int32",
+                    "value": "0"
+                },
+                {
+                    "name": "scaleX",
+                    "type": "System.Single",
+                    "value": "1"
+                },
+                {
+                    "name": "scaleY",
+                    "type": "System.Single",
+                    "value": "1"
+                },
+                {
+                    "name": "positionOffsetX",
+                    "type": "System.Single",
+                    "value": "0"
+                },
+                {
+                    "name": "positionOffsetY",
+                    "type": "System.Single",
+                    "value": "0"
+                }
+            ]
+        },
+        {
+            "layer": 0,
+            "layerID": "",
+            "assetId": "prop_autumn_town_fountain",
+            "uniqueInstanceId": 0,
+            "tilePosition": {
+                "x": 0,
+                "y": 0,
+                "z": 0
+            },
+            "worldPosition": {
+                "x": -2.0,
+                "y": 3.0,
+                "z": 0.0
+            },
+            "assetData": [
+                {
+                    "name": "depthLayer",
+                    "type": "System.Int32",
+                    "value": "0"
+                },
+                {
+                    "name": "scaleX",
+                    "type": "System.Single",
+                    "value": "1"
+                },
+                {
+                    "name": "scaleY",
+                    "type": "System.Single",
+                    "value": "1"
+                },
+                {
+                    "name": "positionOffsetX",
+                    "type": "System.Single",
+                    "value": "0"
+                },
+                {
+                    "name": "positionOffsetY",
+                    "type": "System.Single",
+                    "value": "0"
+                }
+            ]
+        },
+        {
+            "layer": 0,
+            "layerID": "",
+            "assetId": "prop_autumn_town_castle",
+            "uniqueInstanceId": 0,
+            "tilePosition": {
+                "x": 0,
+                "y": 0,
+                "z": 0
+            },
+            "worldPosition": {
+                "x": -3.0,
+                "y": 3.0,
+                "z": 0.0
+            },
+            "assetData": [
+                {
+                    "name": "depthLayer",
+                    "type": "System.Int32",
+                    "value": "0"
+                },
+                {
+                    "name": "scaleX",
+                    "type": "System.Single",
+                    "value": "1"
+                },
+                {
+                    "name": "scaleY",
+                    "type": "System.Single",
+                    "value": "1"
+                },
+                {
+                    "name": "positionOffsetX",
+                    "type": "System.Single",
+                    "value": "0"
+                },
+                {
+                    "name": "positionOffsetY",
+                    "type": "System.Single",
+                    "value": "0"
+                }
+            ]
+        },
+        {
+            "layer": 0,
+            "layerID": "",
+            "assetId": "prop_autumn_town_building",
+            "uniqueInstanceId": 0,
+            "tilePosition": {
+                "x": 0,
+                "y": 0,
+                "z": 0
+            },
+            "worldPosition": {
+                "x": -4.0,
+                "y": 3.0,
+                "z": 0.0
+            },
+            "assetData": [
+                {
+                    "name": "depthLayer",
+                    "type": "System.Int32",
+                    "value": "0"
+                },
+                {
+                    "name": "scaleX",
+                    "type": "System.Single",
+                    "value": "1"
+                },
+                {
+                    "name": "scaleY",
+                    "type": "System.Single",
+                    "value": "1"
+                },
+                {
+                    "name": "positionOffsetX",
+                    "type": "System.Single",
+                    "value": "0"
+                },
+                {
+                    "name": "positionOffsetY",
+                    "type": "System.Single",
+                    "value": "0"
+                }
+            ]
+        },
+        {
+            "layer": 0,
+            "layerID": "",
+            "assetId": "prop_autumn_sign",
+            "uniqueInstanceId": 0,
+            "tilePosition": {
+                "x": 0,
+                "y": 0,
+                "z": 0
+            },
+            "worldPosition": {
+                "x": -5.0,
+                "y": 3.0,
+                "z": 0.0
+            },
+            "assetData": [
+                {
+                    "name": "depthLayer",
+                    "type": "System.Int32",
+                    "value": "0"
+                },
+                {
+                    "name": "scaleX",
+                    "type": "System.Single",
+                    "value": "1"
+                },
+                {
+                    "name": "scaleY",
+                    "type": "System.Single",
+                    "value": "1"
+                },
+                {
+                    "name": "positionOffsetX",
+                    "type": "System.Single",
+                    "value": "0"
+                },
+                {
+                    "name": "positionOffsetY",
+                    "type": "System.Single",
+                    "value": "0"
+                }
+            ]
+        },
+        {
+            "layer": 0,
+            "layerID": "",
+            "assetId": "prop_autumn_gate",
+            "uniqueInstanceId": 0,
+            "tilePosition": {
+                "x": 0,
+                "y": 0,
+                "z": 0
+            },
+            "worldPosition": {
+                "x": -6.0,
+                "y": 3.0,
+                "z": 0.0
+            },
+            "assetData": [
+                {
+                    "name": "depthLayer",
+                    "type": "System.Int32",
+                    "value": "0"
+                },
+                {
+                    "name": "scaleX",
+                    "type": "System.Single",
+                    "value": "1"
+                },
+                {
+                    "name": "scaleY",
+                    "type": "System.Single",
+                    "value": "1"
+                },
+                {
+                    "name": "positionOffsetX",
+                    "type": "System.Single",
+                    "value": "0"
+                },
+                {
+                    "name": "positionOffsetY",
+                    "type": "System.Single",
+                    "value": "0"
+                }
+            ]
+        },
+        {
+            "layer": 0,
+            "layerID": "",
             "assetId": "prop_light_sun",
             "uniqueInstanceId": 0,
             "tilePosition": {
@@ -3813,7 +4329,7 @@
         {
             "layer": 0,
             "layerID": "",
-            "assetId": "prop_logic_playerstart",
+            "assetId": "prop_player_start",
             "uniqueInstanceId": 0,
             "tilePosition": {
                 "x": 0,

@@ -4520,63 +4520,6 @@ Tilemap:
   m_CorrespondingSourceObject: {fileID: 2976508538871070675, guid: 93f13506cbe22e6c0ad9fce05c7357aa, type: 3}
   m_PrefabInstance: {fileID: 6231923327679734848}
   m_PrefabAsset: {fileID: 0}
---- !u!1001 &29246039058401232
-PrefabInstance:
-  m_ObjectHideFlags: 0
-  serializedVersion: 2
-  m_Modification:
-    serializedVersion: 3
-    m_TransformParent: {fileID: 0}
-    m_Modifications:
-    - target: {fileID: 4400578463720866240, guid: c686e6db951ce2e599175853a07449e6, type: 3}
-      propertyPath: m_Name
-      value: PropAutumnTownBuilding
-      objectReference: {fileID: 0}
-    - target: {fileID: 5806755195810956592, guid: c686e6db951ce2e599175853a07449e6, type: 3}
-      propertyPath: m_LocalPosition.x
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 5806755195810956592, guid: c686e6db951ce2e599175853a07449e6, type: 3}
-      propertyPath: m_LocalPosition.y
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 5806755195810956592, guid: c686e6db951ce2e599175853a07449e6, type: 3}
-      propertyPath: m_LocalPosition.z
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 5806755195810956592, guid: c686e6db951ce2e599175853a07449e6, type: 3}
-      propertyPath: m_LocalRotation.w
-      value: 1
-      objectReference: {fileID: 0}
-    - target: {fileID: 5806755195810956592, guid: c686e6db951ce2e599175853a07449e6, type: 3}
-      propertyPath: m_LocalRotation.x
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 5806755195810956592, guid: c686e6db951ce2e599175853a07449e6, type: 3}
-      propertyPath: m_LocalRotation.y
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 5806755195810956592, guid: c686e6db951ce2e599175853a07449e6, type: 3}
-      propertyPath: m_LocalRotation.z
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 5806755195810956592, guid: c686e6db951ce2e599175853a07449e6, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.x
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 5806755195810956592, guid: c686e6db951ce2e599175853a07449e6, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.y
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 5806755195810956592, guid: c686e6db951ce2e599175853a07449e6, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.z
-      value: 0
-      objectReference: {fileID: 0}
-    m_RemovedComponents: []
-    m_RemovedGameObjects: []
-    m_AddedGameObjects: []
-    m_AddedComponents: []
-  m_SourcePrefab: {fileID: 100100000, guid: c686e6db951ce2e599175853a07449e6, type: 3}
 --- !u!1001 &6231923327679734848
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -4641,4 +4584,3 @@ SceneRoots:
   - {fileID: 1277914727}
   - {fileID: 2108759964}
   - {fileID: 1587997080}
-  - {fileID: 29246039058401232}
