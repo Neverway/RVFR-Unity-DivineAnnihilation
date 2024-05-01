@@ -525,7 +525,19 @@ MonoBehaviour:
     - {fileID: 11400000, guid: f066a9379c2267c33ae0669ecca60505, type: 2}
     - {fileID: 11400000, guid: eb35856aa1e6d1adbbdf307bd8917f5f, type: 2}
     - {fileID: 11400000, guid: 03627d7e06f4c46848a530b919646370, type: 2}
-  characters: []
+  characters:
+  - name: Temp
+    spacers: []
+    characters:
+    - {fileID: 11400000, guid: ef580c58a3c070e6a96fb3bf0a52d2a7, type: 2}
+    - {fileID: 11400000, guid: ef7a35dbe61c36c06bd4066440e648fa, type: 2}
+    - {fileID: 11400000, guid: 3af27c3f1c3d98a5c97a8c756deaed40, type: 2}
+    - {fileID: 11400000, guid: 952027f7ca60b3ba4b187ca3027cf97e, type: 2}
+    - {fileID: 11400000, guid: a0e1a26006ef06a2c945b42d6ed064a9, type: 2}
+    - {fileID: 11400000, guid: 7ccdace2dde9b37dc9d8047a8414889b, type: 2}
+    - {fileID: 11400000, guid: a347ab08e1b06c18f8f3cb4c37f28aa6, type: 2}
+    - {fileID: 11400000, guid: 386f37cf8f84b5c748ecb8a3bdab1207, type: 2}
+    - {fileID: 11400000, guid: df9aa30b351f7aaeb8f78788dc82f49a, type: 2}
   sprites: []
   missingTileFallback: {fileID: 0}
   missingObjectFallback: {fileID: 5586017912021309343, guid: d4fb4183ed8441296b7ecd3e1ca6173f, type: 3}

@@ -12,7 +12,8 @@ using UnityEngine;
 public class CharacterData : Actor
 {
     // DON'T FORGET TO MODIFY THE Pawn & CharacterState CLASS TO MATCH THIS DATA!!!
-    public string characterName;
+    //public string characterName; this is not needed as we use actorName in place of this
+    public PawnController defaultController;
     public float health;
     public float movementSpeed;
     public string team;

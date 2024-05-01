@@ -51,7 +51,7 @@
      <Compile Include="Assets/Resources/Scripts/Framework Customs/Item_Defense_Feet.cs" />
      <Compile Include="Assets/Resources/Scripts/Framework Customs/Prop.cs" />
      <Compile Include="Assets/Resources/Scripts/Integratables/Trigger2D_Pickup.cs" />
-     <Compile Include="Assets/Resources/Scripts/Framework/EditorPropAssociator.cs" />
+     <Compile Include="Assets/Resources/Scripts/Gamemodes/TopDown2D/Controllers/AIController_TopDown2D.cs" />
      <Compile Include="Assets/Resources/Levels/LB_LevelEditor.cs" />
      <Compile Include="Assets/Resources/Scripts/Integratables/Experimental/Object_Grabbable.cs" />
      <Compile Include="Assets/Resources/Scripts/Framework Customs/Item_Weapon_Bladed.cs" />
@@ -85,7 +85,6 @@
      <Compile Include="Assets/Resources/Scripts/Framework/PawnController.cs" />
      <Compile Include="Assets/Resources/Scripts/Integratables/LogicGate_And.cs" />
      <Compile Include="Assets/Resources/Scripts/Integratables/Trigger2D_Interaction.cs" />
-     <Compile Include="Assets/Resources/Scripts/Gamemodes/TopDown2D/PlayerController_TopDown2D.cs" />
      <Compile Include="Assets/Resources/Scripts/Framework Customs/Item_Utility.cs" />
      <Compile Include="Assets/Resources/Scripts/Framework Customs/Item_Defense_Back.cs" />
      <Compile Include="Assets/Resources/Scripts/Framework Customs/Item_Defense_Legs.cs" />
@@ -108,6 +107,7 @@
      <Compile Include="Assets/Resources/Scripts/Framework Customs/Item_Weapon.cs" />
      <Compile Include="Assets/Resources/Scripts/Framework/ToolFrameworkManager.cs" />
      <Compile Include="Assets/Resources/Scripts/Framework/ToolFrameworkManagerProps.cs" />
+     <Compile Include="Assets/Resources/Scripts/Gamemodes/TopDown2D/Controllers/PlayerController_TopDown2D.cs" />
      <Compile Include="Assets/Resources/Scripts/Framework Customs/Item_Weapon_Projectile.cs" />
      <Compile Include="Assets/Resources/Scripts/Integratables/Experimental/Particle_DataExposer.cs" />
      <Compile Include="Assets/Resources/Widgets/Framework Customs/WB_Title.cs" />
@@ -126,6 +126,7 @@
      <Compile Include="Assets/Resources/Widgets/Framework Customs/WB_Extras.cs" />
      <Compile Include="Assets/Resources/Scripts/Integratables/Trigger2D_Event.cs" />
      <Compile Include="Assets/Resources/Scripts/Framework/temp.cs" />
+     <Compile Include="Assets/Resources/Scripts/Gamemodes/TopDown2D/Controllers/Pawn_Pathfinder.cs" />
      <Compile Include="Assets/Resources/Scripts/Integratables/Experimental/UI_Image_EntityEquippedItems.cs" />
      <Compile Include="Assets/Resources/Scripts/Integratables/Trigger2D_Interactable.cs" />
      <Compile Include="Assets/Resources/Widgets/Framework/WB_LevelEditor_Inspector.cs" />
@@ -203,6 +204,7 @@
      <Folder Include="Assets/Resources/Levels" />
      <Folder Include="Assets/Resources" />
      <None Include="Assets/TextMesh Pro/Shaders/TMPro_Properties.cginc" />
+     <Folder Include="Assets/Resources/Scripts/Gamemodes/TopDown2D/Controllers" />
      <Folder Include="Assets/Packages/Fonts" />
      <Folder Include="Assets/Packages/Xelu_Prompts/Others/Google Stadia" />
      <Folder Include="Assets/Resources/Sprites/Tilesets/Dev" />
@@ -507,6 +509,9 @@
      </Reference>
      <Reference Include="Unity.VisualScripting.Antlr3.Runtime">
      <HintPath>/home/lizband/Desktop/Neverway/Repositories/RVFR-DivineAnnihilation-Unity/RivenFramework-Unity/Library/PackageCache/com.unity.visualscripting@1.9.1/Runtime/VisualScripting.Flow/Dependencies/NCalc/Unity.VisualScripting.Antlr3.Runtime.dll</HintPath>
+     </Reference>
+     <Reference Include="Pathfinding.Ionic.Zip.Reduced">
+     <HintPath>/home/lizband/Desktop/Neverway/Repositories/RVFR-DivineAnnihilation-Unity/RivenFramework-Unity/Assets/AstarPathfindingProject/Plugins/DotNetZip/Pathfinding.Ionic.Zip.Reduced.dll</HintPath>
      </Reference>
      <Reference Include="netstandard">
      <HintPath>/home/lizband/Unity/Hub/Editor/2022.3.15f1/Editor/Data/NetStandard/ref/2.1.0/netstandard.dll</HintPath>
@@ -1053,6 +1058,18 @@
      </Reference>
   </ItemGroup>
   <ItemGroup>
+    <ProjectReference Include="PackageToolsEditor.csproj">
+      <Project>{13f22f34-4b60-0e8a-c23f-6f039952f0b0}</Project>
+      <Name>PackageToolsEditor</Name>
+    </ProjectReference>
+    <ProjectReference Include="AstarPathfindingProjectEditor.csproj">
+      <Project>{ea743795-18b7-aff7-9ae2-ada55caeb2a8}</Project>
+      <Name>AstarPathfindingProjectEditor</Name>
+    </ProjectReference>
+    <ProjectReference Include="AstarPathfindingProject.csproj">
+      <Project>{5f5d754b-aaa4-feb4-c648-d4acfbfc3e00}</Project>
+      <Name>AstarPathfindingProject</Name>
+    </ProjectReference>
   </ItemGroup>
   <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
   <!-- To modify your build process, add your task inside one of the targets below and uncomment it.

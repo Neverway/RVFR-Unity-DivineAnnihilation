@@ -1,0 +1,33 @@
+{
+    "tiles": [],
+    "assets": [
+        {
+            "layer": 0,
+            "layerID": "",
+            "assetId": "character_miyu",
+            "uniqueInstanceId": 0,
+            "tilePosition": {
+                "x": 0,
+                "y": 0,
+                "z": 0
+            },
+            "worldPosition": {
+                "x": -4.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "assetData": [
+                {
+                    "name": "depthLayer",
+                    "type": "System.Int32",
+                    "value": "0"
+                },
+                {
+                    "name": "defaultStateId",
+                    "type": "System.String",
+                    "value": "character_miyu"
+                }
+            ]
+        }
+    ]
+}

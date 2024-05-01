@@ -17,6 +17,7 @@ public class Pawn : MonoBehaviour
     public PawnController currentController;
     public CharacterData defaultState;
     public CharacterState currentState;
+    public string defaultStateId; // Used to store what character this entity was supposed to be in the level editor
 
     public bool isPossessed;
     public bool isPaused;
@@ -51,6 +52,10 @@ public class Pawn : MonoBehaviour
     //=-----------------=
     private void Awake()
     {
+        if (defaultStateId != "")
+        {
+            SetPawnDefaultState(gameInstance.GetComponent<ProjectData>().GetCharacterFromMemory(defaultStateId));
+        }
         PassCharacterDataToCurrentState();
         currentController.PawnAwake(this);
     }
@@ -98,11 +103,20 @@ public class Pawn : MonoBehaviour
     // ------------------------------------------------------------------
     private void PassCharacterDataToCurrentState()
     {
+        if (defaultState.defaultController is null)
+        {
+            Debug.LogWarning($"{defaultState.name} state is missing a default controller! Please assign one or the game may become unstable!");
+        }
+        else
+        {
+            currentController = defaultState.defaultController;
+        }
         currentState.characterName = defaultState.actorName;
         currentState.health = defaultState.health;
         currentState.movementSpeed = defaultState.movementSpeed;
         currentState.team = defaultState.team;
         currentState.animationController = defaultState.animationController;
+        if (GetComponent<Animator>()) GetComponent<Animator>().runtimeAnimatorController = currentState.animationController;
         currentState.characterSounds = defaultState.characterSounds;
         // Add project specific variables below this line!
         currentState.sprintSpeedMultiplier = defaultState.sprintSpeedMultiplier;
@@ -186,6 +200,7 @@ public class Pawn : MonoBehaviour
     {
         // Sets the type of character
         defaultState = _playerState;
+        defaultStateId = _playerState.id;
         PassCharacterDataToCurrentState();
     }
 }

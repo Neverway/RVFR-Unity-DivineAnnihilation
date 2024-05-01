@@ -907,10 +907,10 @@ public class WB_LevelEditor : MonoBehaviour
             case "prop":
                 break;
             case "item":
-                if (asset.GetComponent<Trigger2D_Pickup>()) asset.GetComponent<Trigger2D_Pickup>().item = projectData.GetItemFromMemory(hotBarTileID[currentHotBarIndex]);
+                if (assetRef.GetComponent<Trigger2D_Pickup>()) assetRef.GetComponent<Trigger2D_Pickup>().item = projectData.GetItemFromMemory(hotBarTileID[currentHotBarIndex]);
                 break;
             case "character":
-                asset.GetComponent<Pawn>().SetPawnDefaultState(projectData.GetCharacterFromMemory(hotBarTileID[currentHotBarIndex]));
+                assetRef.GetComponent<Pawn>().SetPawnDefaultState(projectData.GetCharacterFromMemory(hotBarTileID[currentHotBarIndex]));
                 break;
         }
         

@@ -176,19 +176,43 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: -4335853035724456227, guid: ff3469225baab858c9ebc9e25666dba4, type: 3}
       propertyPath: scriptDataList.Array.size
-      value: 1
+      value: 2
       objectReference: {fileID: 0}
     - target: {fileID: -4335853035724456227, guid: ff3469225baab858c9ebc9e25666dba4, type: 3}
       propertyPath: scriptDataList.Array.data[0].targetScript
       value: 
       objectReference: {fileID: 876144415130711512}
     - target: {fileID: -4335853035724456227, guid: ff3469225baab858c9ebc9e25666dba4, type: 3}
+      propertyPath: scriptDataList.Array.data[1].targetScript
+      value: 
+      objectReference: {fileID: 6503492705110824958}
+    - target: {fileID: -4335853035724456227, guid: ff3469225baab858c9ebc9e25666dba4, type: 3}
       propertyPath: scriptDataList.Array.data[0].exposedVariables.Array.size
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: -4335853035724456227, guid: ff3469225baab858c9ebc9e25666dba4, type: 3}
+      propertyPath: scriptDataList.Array.data[1].exposedVariables.Array.size
       value: 1
       objectReference: {fileID: 0}
     - target: {fileID: -4335853035724456227, guid: ff3469225baab858c9ebc9e25666dba4, type: 3}
       propertyPath: scriptDataList.Array.data[0].exposedVariables.Array.data[0]
       value: depthLayer
+      objectReference: {fileID: 0}
+    - target: {fileID: -4335853035724456227, guid: ff3469225baab858c9ebc9e25666dba4, type: 3}
+      propertyPath: scriptDataList.Array.data[0].exposedVariables.Array.data[1]
+      value: depthLayer
+      objectReference: {fileID: 0}
+    - target: {fileID: -4335853035724456227, guid: ff3469225baab858c9ebc9e25666dba4, type: 3}
+      propertyPath: scriptDataList.Array.data[1].exposedVariables.Array.data[0]
+      value: defaultStateId
+      objectReference: {fileID: 0}
+    - target: {fileID: 496238370903847990, guid: ff3469225baab858c9ebc9e25666dba4, type: 3}
+      propertyPath: m_Enabled
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1558544786609910459, guid: ff3469225baab858c9ebc9e25666dba4, type: 3}
+      propertyPath: m_Enabled
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 2121626569330980639, guid: ff3469225baab858c9ebc9e25666dba4, type: 3}
       propertyPath: defaultState
@@ -242,6 +266,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Pawn_TopDown2D
       objectReference: {fileID: 0}
+    - target: {fileID: 8752540084501693341, guid: ff3469225baab858c9ebc9e25666dba4, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects:
@@ -264,6 +292,15 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 7406508485276304133, guid: ff3469225baab858c9ebc9e25666dba4, type: 3}
       insertIndex: -1
       addedObject: {fileID: 73887204948189161}
+    - targetCorrespondingSourceObject: {fileID: 7406508485276304133, guid: ff3469225baab858c9ebc9e25666dba4, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 7778558383674791718}
+    - targetCorrespondingSourceObject: {fileID: 7406508485276304133, guid: ff3469225baab858c9ebc9e25666dba4, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 2206603918302179717}
+    - targetCorrespondingSourceObject: {fileID: 7406508485276304133, guid: ff3469225baab858c9ebc9e25666dba4, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 373890310860144448}
   m_SourcePrefab: {fileID: 100100000, guid: ff3469225baab858c9ebc9e25666dba4, type: 3}
 --- !u!1 &2448181450499351524 stripped
 GameObject:
@@ -332,7 +369,7 @@ SpriteRenderer:
   m_SortingLayerID: -1085013203
   m_SortingLayer: 1
   m_SortingOrder: 0
-  m_Sprite: {fileID: 21300000, guid: 03f11a62bc345e905a346e898f0cab09, type: 3}
+  m_Sprite: {fileID: 21300000, guid: 7dfec4e8ff42c6879bcb75f704691d7c, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
@@ -391,6 +428,77 @@ Rigidbody2D:
   m_SleepingMode: 1
   m_CollisionDetection: 0
   m_Constraints: 4
+--- !u!114 &7778558383674791718
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2448181450499351524}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e13585c61d79d2c5883664e5bf959990, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  currentAction: 1
+  items: []
+  equippedItems: []
+  drops: []
+  bladedWeaponPrefab: {fileID: 0}
+  throwableUtilityPrefab: {fileID: 0}
+--- !u!114 &2206603918302179717
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2448181450499351524}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 373b52eb9bf8c40f785bb6947a1aee66, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  version: 1
+  drawGizmos: 1
+  detailedGizmos: 0
+  startEndModifier:
+    addPoints: 0
+    exactStartPoint: 3
+    exactEndPoint: 3
+    useRaycasting: 0
+    mask:
+      serializedVersion: 2
+      m_Bits: 4294967295
+    useGraphRaycasting: 0
+  traversableTags: -1
+  tagPenalties: 0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
+  graphMask:
+    value: -1
+--- !u!114 &373890310860144448
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2448181450499351524}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2960aee774704fc078722011e29e0b23, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  targetPoint: {fileID: 0}
+  speed: 3
+--- !u!114 &6503492705110824958 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 2121626569330980639, guid: ff3469225baab858c9ebc9e25666dba4, type: 3}
+  m_PrefabInstance: {fileID: 5129745348347650273}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2448181450499351524}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7116100b736c4bba4957837d8df60753, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
 --- !u!4 &7443549735799978621 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 2340826424920119964, guid: ff3469225baab858c9ebc9e25666dba4, type: 3}
