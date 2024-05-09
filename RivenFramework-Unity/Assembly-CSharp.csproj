@@ -69,6 +69,7 @@
      <Compile Include="Assets/Resources/Scripts/Integratables/LogicGate_Not.cs" />
      <Compile Include="Assets/Resources/Scripts/Components/Tile_Paralax.cs" />
      <Compile Include="Assets/Resources/Scripts/Framework/LevelManager.cs" />
+     <Compile Include="Assets/Resources/Scripts/Gamemodes/TopDown2D/Controllers/temp.cs" />
      <Compile Include="Assets/Resources/Scripts/Framework Customs/Item_Magic.cs" />
      <Compile Include="Assets/Resources/Scripts/Framework Customs/Item_Defense.cs" />
      <Compile Include="Assets/Resources/Scripts/Integratables/Volume2D_Warp.cs" />
@@ -114,6 +115,7 @@
      <Compile Include="Assets/Resources/Scripts/Framework/ToolFrameworkManagerItems.cs" />
      <Compile Include="Assets/Resources/Scripts/Integratables/Experimental/UI_Image_EntityHealth.cs" />
      <Compile Include="Assets/Resources/Scripts/Framework/WorldLoader.cs" />
+     <Compile Include="Assets/Resources/Scripts/Gamemodes/TopDown2D/Controllers/PawnController_TopDown2D.cs" />
      <Compile Include="Assets/Resources/Scripts/Framework Customs/Item_Defense_Chest.cs" />
      <Compile Include="Assets/Resources/Scripts/Integratables/Logic_Processor.cs" />
      <Compile Include="Assets/Resources/Scripts/Framework/Volume2D.cs" />

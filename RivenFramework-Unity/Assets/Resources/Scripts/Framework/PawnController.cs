@@ -1,6 +1,6 @@
 //===================== (Neverway 2024) Written by Liz M. =====================
 //
-// Purpose:
+// Purpose: This script serves as a base class for controlling pawns in the game
 // Notes:
 //
 //=============================================================================
