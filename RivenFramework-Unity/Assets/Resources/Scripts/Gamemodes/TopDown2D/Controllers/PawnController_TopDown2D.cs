@@ -117,7 +117,6 @@ public class PawnController_TopDown2D : PawnController
         pawnRigidbody2D = _pawn.GetComponent<Rigidbody2D>();
         if (pawnRigidbody2D)
         {
-            Debug.LogWarning("moving");
             pawnRigidbody2D.MovePosition(position + new Vector3(
                 _movement.x, 
                 _movement.y, 

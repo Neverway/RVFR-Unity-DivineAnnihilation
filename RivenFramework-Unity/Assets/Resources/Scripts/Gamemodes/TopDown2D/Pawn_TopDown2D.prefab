@@ -208,11 +208,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 496238370903847990, guid: ff3469225baab858c9ebc9e25666dba4, type: 3}
       propertyPath: m_Enabled
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 1558544786609910459, guid: ff3469225baab858c9ebc9e25666dba4, type: 3}
       propertyPath: m_Enabled
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 2121626569330980639, guid: ff3469225baab858c9ebc9e25666dba4, type: 3}
       propertyPath: defaultState
@@ -268,7 +268,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 8752540084501693341, guid: ff3469225baab858c9ebc9e25666dba4, type: 3}
       propertyPath: m_IsActive
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -488,6 +488,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   targetPoint: {fileID: 0}
   speed: 3
+  movement: {x: 0, y: 0}
 --- !u!114 &6503492705110824958 stripped
 MonoBehaviour:
   m_CorrespondingSourceObject: {fileID: 2121626569330980639, guid: ff3469225baab858c9ebc9e25666dba4, type: 3}

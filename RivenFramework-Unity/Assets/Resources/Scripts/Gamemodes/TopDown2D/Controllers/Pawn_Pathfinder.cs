@@ -15,18 +15,23 @@ public class Pawn_Pathfinder : MonoBehaviour
     //=-----------------=
     // Public Variables
     //=-----------------=
+    [Tooltip("Where the pawn wants to be (Like beside a party member or in front of an enemy)")]
     public Transform targetPoint;
-    public float speed = 3;
+    [Tooltip("Calculated in fixed update, the current direction the pawn wants to travel")]
     public Vector2 movement;
+    [Tooltip("How close the pawn wants to be to it's target")]
+    public float stoppingDistance = 1.5f;
+    
+    public bool following;
 
 
     //=-----------------=
     // Private Variables
     //=-----------------=
-    private float nextWaypointDistance = 3f;
-    private Path path;
-    private int currentWaypoint = 0;
-    private bool reachedEndOfPath = false;
+    public float nextWaypointDistance = 3f;
+    public Path path;
+    public int currentWaypoint = 0;
+    public bool reachedEndOfPath = false;
 
 
     //=-----------------=
@@ -43,31 +48,27 @@ public class Pawn_Pathfinder : MonoBehaviour
     {
         pawnRigidbody2D = GetComponent<Rigidbody2D>();
         seeker = GetComponent<Seeker>();
-
+        
+        InvokeRepeating(nameof(UpdatePath), 0f, 0.5f);
     }
 
     private void FixedUpdate()
     {
-        if (path is null) return;
-        if (currentWaypoint >= path.vectorPath.Count)
+        if (!following || InRangeOfTarget() || path is null)
         {
-            reachedEndOfPath = true;
+            CancelPath();
+            movement = new Vector2(0,0);
             return;
         }
-        else
-        {
-            reachedEndOfPath = false;
-        }
-
-        movement = ((Vector2)path.vectorPath[currentWaypoint] - pawnRigidbody2D.position).normalized;
-        //Vector2 force = movement * (speed * Time.deltaTime);
         
-        //pawnRigidbody2D.AddForce(force);
+        UpdatePathingWaypoints();
 
-        float distance = Vector2.Distance(pawnRigidbody2D.position, path.vectorPath[currentWaypoint]);
-        if (distance < nextWaypointDistance)
+        
+        // Avoid possible null exceptions
+        if (path != null && currentWaypoint < path.vectorPath.Count)
         {
-            currentWaypoint++;
+            // Update desired movement direction along path
+            movement = ((Vector2)path.vectorPath[currentWaypoint] - pawnRigidbody2D.position).normalized;
         }
     }
 
@@ -84,17 +85,42 @@ public class Pawn_Pathfinder : MonoBehaviour
         }
     }
 
+    private void UpdatePathingWaypoints()
+    {
+        if (currentWaypoint < path.vectorPath.Count)
+        {
+            reachedEndOfPath = false;
+        }
+        else
+        {
+            reachedEndOfPath = true;
+            return;
+        }
+
+
+        float distance = Vector2.Distance(pawnRigidbody2D.position, path.vectorPath[currentWaypoint]);
+        if (distance < nextWaypointDistance)
+        {
+            currentWaypoint++;
+        }
+    }
+
+    private bool InRangeOfTarget()
+    {
+        return Vector2.Distance(transform.position, targetPoint.position) <= stoppingDistance;
+    }
+
 
     //=-----------------=
     // External Functions
     //=-----------------=
     public void UpdatePath()
     {
-        if (targetPoint)
-        {
-            if (seeker.IsDone()) seeker.StartPath(pawnRigidbody2D.position, targetPoint.position, OnPathComplete);
-        }
+        if (!following) return;
+        if (!targetPoint) return;
+        if (seeker.IsDone()) seeker.StartPath(pawnRigidbody2D.position, targetPoint.position, OnPathComplete);
     }
+    
     
     public void CancelPath()
     {

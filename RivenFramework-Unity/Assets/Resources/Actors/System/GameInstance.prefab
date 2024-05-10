@@ -567,6 +567,7 @@ MonoBehaviour:
   PlayerControllerClasses:
   - {fileID: 11400000, guid: 02844299f83062e3688fb3e76ac2692a, type: 2}
   - {fileID: 11400000, guid: 39e9830e6bc5e60ee9bf7a0a613f8d82, type: 2}
+  - {fileID: 11400000, guid: 68e921b83cdc4f62bacc7fc1080b6872, type: 2}
   localPlayerCharacter: {fileID: 0}
 --- !u!114 &5917810448728512710
 MonoBehaviour:

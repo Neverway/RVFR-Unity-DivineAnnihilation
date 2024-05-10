@@ -46,21 +46,7 @@ public class AIController_TopDown2D : PawnController_TopDown2D
         if (pawnPathfinder)
         {
             UpdateMovement(_pawn, pawnPathfinder.movement);
-        }
-    }
-
-    public override void PawnFixedUpdate(Pawn _pawn)
-    {
-        base.PawnFixedUpdate(_pawn);
-        pawnPathfinder = _pawn.GetComponent<Pawn_Pathfinder>();
-        if (pawnPathfinder is null) return;
-        if (following)
-        {
-            pawnPathfinder.UpdatePath();
-        }
-        else
-        {
-            pawnPathfinder.CancelPath();
+            UpdateAnimator(_pawn, pawnPathfinder.movement);
         }
     }
     
