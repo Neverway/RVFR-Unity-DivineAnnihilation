@@ -46,14 +46,14 @@ public class AIController_TopDown2D : PawnController_TopDown2D
         if (pawnPathfinder)
         {
             // Logic for following goes here
-            /*
+            
             if (gameInstance.localPlayerCharacter)
             {
                 pawnPathfinder.targetPoint = gameInstance.localPlayerCharacter.transform;
                 pawnPathfinder.following = true;
             }
             UpdateMovement(_pawn, pawnPathfinder.movement);
-            UpdateAnimator(_pawn, pawnPathfinder.movement);*/
+            UpdateAnimator(_pawn, pawnPathfinder.movement);
         }
     }
     
@@ -85,9 +85,4 @@ public class AIController_TopDown2D : PawnController_TopDown2D
     //=-----------------=
     // External Functions
     //=-----------------=
-    public bool NavigateToPoint(Vector3 _targetPoint)
-    {
-        bool wasSuccessful = false;
-        return wasSuccessful;
-    }
 }
