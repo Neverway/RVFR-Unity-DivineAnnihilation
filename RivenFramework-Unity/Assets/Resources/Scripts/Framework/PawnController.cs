@@ -31,6 +31,7 @@ public abstract class PawnController : ScriptableObject
     // Mono Functions
     //=-----------------=
 
+    
     //=-----------------=
     // Internal Functions
     //=-----------------=

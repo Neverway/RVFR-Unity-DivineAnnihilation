@@ -7,6 +7,7 @@
 
 using System;
 using System.Collections;
+using System.Collections.Generic;
 using UnityEngine;
 
 public class Pawn : MonoBehaviour
@@ -127,17 +128,17 @@ public class Pawn : MonoBehaviour
     //=-----------------=
     // External Functions
     //=-----------------=
-    public bool IsGrounded3D()
-    {
-        return Physics.CheckSphere(transform.position - new Vector3(0, 0, 0), 0.4f, groundMask);
-    }
-    
     public bool IsPlayerControlled()
     {
         if (!gameInstance) gameInstance = FindObjectOfType<GameInstance>();
         return gameInstance.PlayerControllerClasses.Contains(currentController);
     }
 
+    public bool IsGrounded3D()
+    {
+        return Physics.CheckSphere(transform.position - new Vector3(0, 0, 0), 0.4f, groundMask);
+    }
+    
     public void Move(Vector3 _movement, string _mode)
     {
         if (_mode == "translate") transform.Translate(_movement * (
@@ -184,17 +185,6 @@ public class Pawn : MonoBehaviour
     {
         // Instantly sets the pawns health to zero, firing its onDeath event
     }
-    
-    public void GetPawnController()
-    {
-        // Returns the type of controller that is possessing this pawn
-        // This can be used to do things like checking if a pawn is possessed by a player
-    }
-
-    public void SetPawnController()
-    {
-        // Sets the type of controller that is possessing this pawn
-    }
 
     public void SetPawnDefaultState(CharacterData _playerState)
     {
@@ -203,4 +193,24 @@ public class Pawn : MonoBehaviour
         defaultStateId = _playerState.id;
         PassCharacterDataToCurrentState();
     }
+
+    //=-----------------=
+    // Protected Pawn Functions
+    //=-----------------=
+    [Tooltip("Returns a list of objects within range of the character's vision")]
+    protected List<GameObject> Look()
+    {
+        var seenObjects = new List<GameObject>();
+        return seenObjects;
+    }
+    /*
+    protected List<GameObject> Listen()
+    {
+        
+    }
+    
+    protected List<GameObject> Smell()
+    {
+        
+    }*/
 }

@@ -45,8 +45,15 @@ public class AIController_TopDown2D : PawnController_TopDown2D
         pawnPathfinder = _pawn.GetComponent<Pawn_Pathfinder>();
         if (pawnPathfinder)
         {
+            // Logic for following goes here
+            /*
+            if (gameInstance.localPlayerCharacter)
+            {
+                pawnPathfinder.targetPoint = gameInstance.localPlayerCharacter.transform;
+                pawnPathfinder.following = true;
+            }
             UpdateMovement(_pawn, pawnPathfinder.movement);
-            UpdateAnimator(_pawn, pawnPathfinder.movement);
+            UpdateAnimator(_pawn, pawnPathfinder.movement);*/
         }
     }
     
