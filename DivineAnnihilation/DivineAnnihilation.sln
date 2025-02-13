@@ -1,0 +1,29 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 11.00
+# Visual Studio 2010
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Assembly-CSharp", "Assembly-CSharp.csproj", "{ccfd5fd0-ce04-f3fc-a175-47a287b77705}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AstarPathfindingProjectEditor", "AstarPathfindingProjectEditor.csproj", "{e074bd35-ba57-d2fc-311e-6cca9dde8001}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AstarPathfindingProject", "AstarPathfindingProject.csproj", "{9e43d2fc-839c-03e5-6cc1-351f0d775fb0}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PackageToolsEditor", "PackageToolsEditor.csproj", "{90416d45-a42b-579f-0d07-c223a680d230}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{ccfd5fd0-ce04-f3fc-a175-47a287b77705}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{ccfd5fd0-ce04-f3fc-a175-47a287b77705}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{e074bd35-ba57-d2fc-311e-6cca9dde8001}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{e074bd35-ba57-d2fc-311e-6cca9dde8001}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{9e43d2fc-839c-03e5-6cc1-351f0d775fb0}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{9e43d2fc-839c-03e5-6cc1-351f0d775fb0}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{90416d45-a42b-579f-0d07-c223a680d230}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{90416d45-a42b-579f-0d07-c223a680d230}.Debug|Any CPU.Build.0 = Debug|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal
